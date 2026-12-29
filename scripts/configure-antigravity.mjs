@@ -119,6 +119,9 @@ function installUpstreamSkills(upstreamPackages) {
   for (const pkg of upstreamPackages) {
     log(`\n[install] ${pkg.category} (${pkg.source}): ${pkg.skills.join(", ")}`);
     const cliArgs = ["--yes", "skills", "add", pkg.source, "--skill", ...pkg.skills, "-g", "-y"];
+    if (pkg.rename && pkg.skills.length === 1) {
+      cliArgs.push("--rename", pkg.rename);
+    }
     if (DRY_RUN) {
       log(`  [dry-run] ${npxCmd} ${cliArgs.join(" ")}`);
       continue;
@@ -136,7 +139,9 @@ function installUpstreamSkills(upstreamPackages) {
 function linkAgentsSkillsToGemini(upstreamPackages) {
   if (DRY_RUN) return;
   ensureDir(GEMINI_SKILLS_DIR);
-  const allUpstream = upstreamPackages.flatMap((p) => p.skills);
+  const allUpstream = upstreamPackages.flatMap((p) =>
+    p.rename && p.skills.length === 1 ? [p.rename] : p.skills
+  );
   for (const skillName of allUpstream) {
     const agentSkillPath = path.join(AGENTS_SKILLS_DIR, skillName);
     const geminiSkillPath = path.join(GEMINI_SKILLS_DIR, skillName);

@@ -53,10 +53,17 @@ Core layout & design rules load on every turn; specialized library skills load *
 
 | Category | Tools / Sites | How Loaded |
 | --- | --- | --- |
-| **UI Components & Registries** | `ui.shadcn.com`, `reactbits.dev`, `ui.aceternity.com`, `motionsites.ai`, `21st.dev`, `lumette.ai` *(paid)* | `ui-registries-and-inspiration` + `shadcn` / `motionsites` MCP |
+| **UI Components & Registries** | `ui.shadcn.com`, `reactbits.dev`, `ui.aceternity.com`, `motionsites.ai`, `21st.dev`, `lumette.ai` *(paid)*, `magicui.design`, `shadcnspace.com`, `motion-primitives.com` | `ui-registries-and-inspiration` + `shadcn` / `motionsites` MCP (+ optional MCPs in `manifests/mcp-servers.optional.json`) |
+| **React, Next.js & UI Craft** | `ui-ux-pro-max`, `impeccable`, `emilkowalski/skills`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-composition-patterns`, `web-design-guidelines`, `anthropic-frontend-design`, `convex-create-component` | Core + on-demand skills in `manifests/skills.json` |
 | **Animated Page & Scroll** | `swiperjs.com`, `lottiefiles.com`, `lenis.dev` | Conditional on-demand (`animated-web-extras`, `lottie-animations`) |
-| **Animation & 3D Libraries** | `gsap.com`, `threejs.org`, `spline.design` | Conditional on-demand (`gsap-*`, `threejs-*`, `spline-interactive`, `web3d-integration-patterns`) |
+| **Animation & 3D Libraries** | `gsap.com`, `threejs.org` / R3F, `spline.design` | Conditional on-demand (`gsap-*`, `threejs-*`, `spline-interactive`, `web3d-integration-patterns`) |
 | **Design & Prototyping** | `figma.com`, `stitch.withgoogle.com` | Conditional on-demand (`design-and-prototyping`, `google-labs-code/stitch-skills`, Figma & Stitch plugins) |
+| **Engineering Workflow** | `obra/superpowers` (`antigravity-plugins-partners/plugin/superpowers`) | Antigravity plugin (`manifests/plugins.json`) |
+
+### Optional Tools & Reference Links
+- **Optional MCP Servers (`manifests/mcp-servers.optional.json`):** `21st-dev/magic-mcp`, `Jpisnice/shadcn-ui-mcp-server`, `ceorkm/reactbits-mcp-server` (`duolabstech/react-bits-mcp-server`), and `stitch` MCP (`https://stitch.googleapis.com/mcp`).
+- **Optional Skill (`Leonxlnx/taste-skill` → `design-taste-frontend`):** Installed separately (`npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -g`) rather than auto-installed in `manifests/skills.json` because `skills.sh` flags it with a security audit warning (`Gen Agent Trust Hub: Critical` / `Snyk: Medium` due to `scripts/look.mjs` and external URL lists).
+- **Frontend Skills & MCP Reference Doc:** [Google Doc Reference](https://docs.google.com/document/d/1_AEG8T3mCzrdQvXD6UDcN8zPZPiMMaIkAeOZwQWegDY/mobilebasic)
 
 ---
 
@@ -105,6 +112,7 @@ frontend-design-skills/
 │   ├── skills.json                    # Upstream frontend skills installed via `npx skills add`
 │   ├── plugins.json                   # Recommended Antigravity Marketplace frontend plugins
 │   ├── mcp-servers.json               # Frontend MCP servers (shadcn, motionsites)
+│   ├── mcp-servers.optional.json      # Optional MCP servers (21st.dev, shadcn-ui, React Bits, Stitch)
 │   └── components.registries.json     # Next.js components.json registries snippet
 └── scripts/
     ├── configure-antigravity.mjs      # Cross-platform installer core

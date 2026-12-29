@@ -1,0 +1,40 @@
+{
+  "note": "Optional Frontend MCP servers that require API keys, personal auth, or manual clone/build. Add desired entries to ~/.gemini/antigravity/mcp_config.json.",
+  "mcpServers": {
+    "21st-dev-magic": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@21st-dev/magic@latest"
+      ],
+      "env": {
+        "API_KEY": "<YOUR_21ST_DEV_API_KEY>"
+      },
+      "repository": "https://github.com/21st-dev/magic-mcp"
+    },
+    "shadcn-ui-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jpisnice/shadcn-ui-mcp-server"
+      ],
+      "repository": "https://github.com/Jpisnice/shadcn-ui-mcp-server"
+    },
+    "reactbits": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "reactbits-mcp-server"
+      ],
+      "repository": "https://github.com/ceorkm/reactbits-mcp-server",
+      "altRepository": "https://github.com/duolabstech/react-bits-mcp-server"
+    },
+    "stitch": {
+      "serverUrl": "https://stitch.googleapis.com/mcp",
+      "env_http_headers": {
+        "X-Goog-Api-Key": "STITCH_API_KEY"
+      },
+      "website": "https://stitch.withgoogle.com/"
+    }
+  }
+}

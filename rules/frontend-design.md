@@ -82,9 +82,10 @@ Automatically ensure these dependencies and setups are configured without asking
 Automatically consult core skills below, and load **conditional** skills on demand only when the task calls for animated websites, 3D/Spline scenes, or Figma/Stitch prototyping (`~/.gemini/config/skills/` and `~/.agents/skills/`):
 
 1. **UI/UX Design, Craft & Component Architecture:**
-   - Read `frontend-design` and `ui-ux-pro-max` for the mandatory 8-principle design standards, design intelligence (product palettes, font pairings, UX guidelines, chart types, and stack-specific UI implementation), and `ui-styling` for accessible shadcn/ui + Tailwind CSS styling and dark mode.
+   - Read `frontend-design` (plus `anthropic-frontend-design` when exploring bespoke aesthetic direction) and `ui-ux-pro-max` for the mandatory 8-principle design standards, design intelligence (product palettes, font pairings, UX guidelines, chart types, and stack-specific UI implementation), and `ui-styling` for accessible shadcn/ui + Tailwind CSS styling and dark mode.
    - Read `impeccable` for overall design direction, visual hierarchy, layout, typography, color, UX copy, accessibility, responsive behavior, and `DESIGN.md` / design tokens; use `design` and `design-system` for brand identity, three-layer token architecture, and component specs, and `brand` / `banner-design` / `slides` when creating branded assets, hero banners, or HTML presentations.
    - Read `emil-design-eng` for interaction polish (press/hover states, popover origin, tooltip timing, clip-path techniques, drag details) and `apple-design` for fluid physical motion, translucent depth, and reduced-motion.
+   - Follow `vercel-react-best-practices`, `vercel-composition-patterns`, and `web-design-guidelines` for React/Next.js performance, bundle optimization, and UI accessibility audits (`vercel-react-native-skills` when building React Native / Expo apps).
    - Use `pick-ui-library` when choosing React/UI libraries; use `prototype` when exploring multiple genuinely different UI directions behind a live picker; use `ask-sonner` for toast notifications; use `mobile-native` when optimizing web apps for mobile/touch/PWA; use `learn-taste` to persist user design corrections into rules or `DESIGN.md`.
 
 2. **Web Animation, Scroll, Carousels & Motion (Load on demand for animated websites):**

@@ -113,6 +113,26 @@
       ]
     },
     {
+      "source": "vercel-labs/agent-skills",
+      "category": "Vercel React, Next.js, Composition & Mobile Best Practices",
+      "loadMode": "on-demand",
+      "skills": [
+        "vercel-react-best-practices",
+        "vercel-react-native-skills",
+        "vercel-composition-patterns",
+        "web-design-guidelines"
+      ]
+    },
+    {
+      "source": "anthropics/skills",
+      "category": "Anthropic Frontend Design (renamed so it coexists with 8-rule frontend-design)",
+      "loadMode": "on-demand",
+      "rename": "anthropic-frontend-design",
+      "skills": [
+        "frontend-design"
+      ]
+    },
+    {
       "source": "anthropics/skills",
       "category": "Browser Testing",
       "loadMode": "on-demand",
