@@ -1,10 +1,10 @@
-# Agent Installation Guide (`frontend-dev-skills`)
+# Agent Installation Guide (`frontend-design-skills`)
 
-If a user gives you this repository (`https://github.com/dotsatya/frontend-dev-skills.git`) and asks you to set up their frontend development rules, skills, plugins, and MCP servers, follow these steps exactly.
+If a user gives you this repository (`https://github.com/dotsatya/frontend-design-skills.git`) and asks you to set up their frontend development rules, skills, plugins, and MCP servers, follow these steps exactly.
 
 ## 1. Run the Installer Script
 
-From the root of the cloned `frontend-dev-skills` repository:
+From the root of the cloned `frontend-design-skills` repository:
 
 - **Windows (PowerShell):**
   ```powershell

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Cross-platform installer for dotsatya/frontend-dev-skills.
+ * Cross-platform installer for dotsatya/frontend-design-skills.
  * Installs frontend rules, local custom skills, upstream skills (via `npx skills`),
  * global memory block, and frontend MCP server entries for Antigravity & compatible agents.
  */
@@ -175,8 +175,8 @@ function mergeMemory() {
   }
   const srcPath = path.join(REPO_ROOT, "memory", "GEMINI.md");
   const snippet = fs.readFileSync(srcPath, "utf8").trim();
-  const startMarker = "<!-- frontend-dev-skills:start -->";
-  const endMarker = "<!-- frontend-dev-skills:end -->";
+  const startMarker = "<!-- frontend-design-skills:start -->";
+  const endMarker = "<!-- frontend-design-skills:end -->";
   const block = `${startMarker}\n${snippet}\n${endMarker}`;
 
   ensureDir(GEMINI_DIR);

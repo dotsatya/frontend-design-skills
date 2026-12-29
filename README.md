@@ -1,4 +1,4 @@
-# frontend-dev-skills
+# frontend-design-skills
 
 Portable **Frontend Development & Design** setup for **Antigravity** (and compatible AI coding agents like Claude Code, Codex, and Cursor).
 
@@ -13,7 +13,7 @@ Contains your always-on `frontend-design` rule, mandatory 8-principle anti-gener
 Copy this repo URL and paste the prompt from [INSTALL_PROMPT.md](./INSTALL_PROMPT.md) directly into Antigravity (or your coding agent):
 
 ```text
-Clone https://github.com/dotsatya/frontend-dev-skills.git into a temporary or scratch folder, follow INSTALL_PROMPT.md, and install all frontend rules, skills, memory, and MCP servers globally on my machine. Then tell me which Antigravity Marketplace plugins to enable.
+Clone https://github.com/dotsatya/frontend-design-skills.git into a temporary or scratch folder, follow INSTALL_PROMPT.md, and install all frontend rules, skills, memory, and MCP servers globally on my machine. Then tell me which Antigravity Marketplace plugins to enable.
 ```
 
 ---
@@ -24,22 +24,22 @@ Requires **Git** and **Node.js (v18+)**.
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/dotsatya/frontend-dev-skills.git
-cd frontend-dev-skills
+git clone https://github.com/dotsatya/frontend-design-skills.git
+cd frontend-design-skills
 .\scripts\install.ps1
 ```
 
 ### macOS / Linux (Bash)
 ```bash
-git clone https://github.com/dotsatya/frontend-dev-skills.git
-cd frontend-dev-skills
+git clone https://github.com/dotsatya/frontend-design-skills.git
+cd frontend-design-skills
 chmod +x scripts/install.sh
 ./scripts/install.sh
 ```
 
 ### What the installer configures
 1. **Always-On Rule:** Copies `rules/frontend-design.md` to `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`).
-2. **Global Memory:** Safely merges `memory/GEMINI.md` into `~/.gemini/GEMINI.md` inside `<!-- frontend-dev-skills:start/end -->` markers without overwriting your existing notes.
+2. **Global Memory:** Safely merges `memory/GEMINI.md` into `~/.gemini/GEMINI.md` inside `<!-- frontend-design-skills:start/end -->` markers without overwriting your existing notes.
 3. **Custom Local Skills:** Installs `skills/frontend-design` and `skills/ui-registries-and-inspiration` into `~/.gemini/config/skills/` and `~/.agents/skills/`.
 4. **Upstream Frontend Skills (`npx skills add`):** Installs all skills listed in `manifests/skills.json` (UI/UX Pro Max, Impeccable, Emil Kowalski motion/polish skills, Framer Motion, GSAP, Three.js, Playwright `webapp-testing`, Convex components) and applies the 8-rule standards header to `ui-ux-pro-max` and `ui-styling`.
 5. **Frontend MCP Servers:** Merges `shadcn` and `motionsites` into `~/.gemini/antigravity/mcp_config.json` (preserving existing MCP servers and creating a `.bak` backup).
@@ -76,7 +76,7 @@ chmod +x scripts/install.sh
 ## Repository Layout
 
 ```text
-frontend-dev-skills/
+frontend-design-skills/
 ├── README.md
 ├── INSTALL_PROMPT.md                  # Copy-paste instructions & checklist for AI agents
 ├── rules/
@@ -105,7 +105,7 @@ frontend-dev-skills/
 Whenever you update your local `~/.gemini/config/rules/frontend-design.md`, `~/.gemini/GEMINI.md`, or local frontend skills on Windows:
 
 ```powershell
-cd path\to\frontend-dev-skills
+cd path\to\frontend-design-skills
 .\scripts\sync-from-local.ps1
 git add .
 git commit -m "Update frontend design rules and skills"
