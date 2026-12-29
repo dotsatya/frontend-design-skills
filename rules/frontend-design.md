@@ -30,7 +30,30 @@ Before delivering any website or landing page, verify:
 - [ ] Meaningful transitions are bound to scroll progress (`ScrollTrigger` or `useScroll`/`useTransform`).
 - [ ] Every button, card, and link has tactile hover + active feedback.
 
-## 2. Stack & Auto-Setup
+## 2. Mandatory 3D / WebGL Rendering Standards (Three.js / R3F Default)
+Whenever building any 3D web scene or interactive WebGL experience (Three.js / React Three Fiber), **never output flat, boxy, low-poly placeholders**. Apply all **8 technical techniques** below by default unless the user explicitly overrides one for a specific project:
+
+1. **Procedural Geometry:** Sculpt curved, detailed meshes mathematically in code (`ExtrudeGeometry`, `LatheGeometry`, `TubeGeometry`, `CatmullRomCurve3`, vertex displacement, beveled profiles) rather than leaving raw `BoxGeometry`/`CylinderGeometry` primitives.
+2. **PBR Materials:** Use Physically Based Rendering (`MeshPhysicalMaterial` / `MeshStandardMaterial`) with calibrated `roughness`, `metalness`, `clearcoat`, glass `transmission`/`ior`, and chrome environment reflections (`PMREMGenerator` / `<Environment>`).
+3. **GPU Instancing:** Use `InstancedMesh` for any repeated environment elements (trees, grass, rocks, particles, props, fasteners) to maintain 60fps performance.
+4. **Procedural Textures:** Generate surface detail (roads, gravel, noise, brushed metal, roughness/normal/bump maps) procedurally via GLSL shaders, `DataTexture`, or `CanvasTexture` instead of flat solid colors.
+5. **Shadow Mapping:** Enable soft shadow maps (`PCFShadowMap` / `shadows="percentage"`) with directional lighting angled to cast natural, grounded shadows (`castShadow`, `receiveShadow`, calibrated bias & frustum).
+6. **Depth of Field:** Apply subtle post-processing Depth of Field (`<DepthOfField>` / `BokehPass` inside `<EffectComposer>`) so the primary 3D subject stays razor-sharp while the background falls off softly.
+7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress (via `useScroll` or GSAP `ScrollTrigger` writing to refs inside `useFrame`, zero React re-renders per frame).
+8. **Emissive Materials:** Use `emissive` properties (`toneMapped={false}` where HDR-driven, paired with subtle `<Bloom>` / `UnrealBloomPass` when appropriate) for lamps, headlights, screens, and glowing accents.
+
+### Pre-Delivery 3D Gate
+Before delivering any 3D/WebGL scene, verify:
+- [ ] Curved/sculpted procedural geometry replaces raw box/cylinder placeholders.
+- [ ] PBR materials (`MeshPhysicalMaterial`/`MeshStandardMaterial`) use realistic roughness, metalness, clearcoat, transmission, and chrome/IBL reflections.
+- [ ] Repeated props use `InstancedMesh` for 60fps draw-call discipline.
+- [ ] Surfaces use procedural shader/canvas/data textures (albedo, roughness, normal) rather than flat colors.
+- [ ] Soft directional shadow maps are enabled and properly framed without shadow acne.
+- [ ] Subtle post-processing Depth of Field isolates the hero subject from background falloff.
+- [ ] Camera paths and 3D object reveals/assemblies are bound to scroll progress.
+- [ ] Lamps, screens, and glowing accents use emissive materials (with subtle bloom when appropriate).
+
+## 3. Stack & Auto-Setup
 Automatically ensure these dependencies and setups are configured without asking the user to run manual terminal commands:
 
 1. **Icons (Animated by Default):**
@@ -54,7 +77,7 @@ Automatically ensure these dependencies and setups are configured without asking
 3. **Standard Quality Checks:**
    - Ensure responsive mobile/desktop layouts and verify zero TypeScript, ESLint, or Next.js build errors before finishing.
 
-## 3. Always-On Frontend & Website Skills
+## 4. Always-On Frontend & Website Skills
 Automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
 
 1. **UI/UX Design, Craft & Component Architecture:**

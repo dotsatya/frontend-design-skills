@@ -60,6 +60,19 @@ chmod +x scripts/install.sh
 
 ---
 
+## The 8 Mandatory 3D / WebGL Rendering Standards (Three.js / R3F)
+
+1. **Procedural Geometry:** Sculpt curved, detailed meshes mathematically in code rather than leaving raw box/cylinder primitives.
+2. **PBR Materials:** Use `MeshPhysicalMaterial` / `MeshStandardMaterial` with calibrated roughness, metalness, clearcoat, glass transmission, and chrome reflections.
+3. **GPU Instancing:** Use `InstancedMesh` for repeated environment elements (trees, grass, particles, props) to maintain 60fps performance.
+4. **Procedural Textures:** Generate surface detail (roads, gravel, noise, roughness maps) procedurally via shaders or canvas textures instead of flat colors.
+5. **Shadow Mapping:** Enable soft shadow maps with directional lighting angled to cast natural, grounded shadows.
+6. **Depth of Field:** Apply subtle post-processing Depth of Field so the primary 3D subject is sharp and the background falls off softly.
+7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
+8. **Emissive Materials:** Use emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.
+
+---
+
 ## Repository Layout
 
 ```text

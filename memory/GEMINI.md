@@ -12,6 +12,18 @@ Whenever the user asks to build, design, or redesign any website or landing page
 7. **Scroll-Linked Motion:** Bind meaningful visual transitions (lighting shifts, parallax, section morphs) to scroll progress using GSAP ScrollTrigger or Framer Motion.
 8. **Micro-Interactions:** Ensure every button, card, and link has tactile hover/active feedback (magnetic pull, light sweep, scale, or state transition).
 
+## Mandatory 3D / WebGL Rendering Standards (Always Active)
+Whenever building a 3D web scene or interactive WebGL experience (Three.js / React Three Fiber), **never output flat, boxy, low-poly placeholders**. Apply these **8 techniques by default** (enforced in `~/.gemini/config/rules/frontend-design.md`, `frontend-design`, `threejs-fundamentals`, and `threejs-react-three-fiber`):
+
+1. **Procedural Geometry:** Sculpt curved, detailed meshes mathematically in code rather than leaving raw box/cylinder primitives.
+2. **PBR Materials:** Use Physically Based Rendering (`MeshPhysicalMaterial` / `MeshStandardMaterial`) with proper roughness, metalness, clearcoat, glass transmission, and chrome reflections.
+3. **GPU Instancing:** Use `InstancedMesh` for any repeated environment elements (trees, grass, particles, props) to maintain 60fps performance.
+4. **Procedural Textures:** Generate surface detail (roads, gravel, noise, roughness maps) procedurally via shaders or canvas textures instead of flat colors.
+5. **Shadow Mapping:** Enable soft shadow maps with directional lighting angled to cast natural, grounded shadows.
+6. **Depth of Field:** Apply subtle post-processing Depth of Field so the primary 3D subject is sharp and the background falls off softly.
+7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
+8. **Emissive Materials:** Use emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.
+
 ## Persistent Frontend Stack & Skill Pointers
 - **Default Stack & Frontend Rule:** `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`)
 - **Primary Skills:** `frontend-design`, `ui-ux-pro-max`, `ui-registries-and-inspiration`, `ui-styling`, `impeccable`, `animate`, `choreograph`, `motion-framer`, `gsap-*`, `threejs-*`

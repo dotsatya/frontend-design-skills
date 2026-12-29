@@ -51,6 +51,19 @@ When building or redesigning any website or landing page, **never generate gener
 const UI_STYLING_SECTION = `### Mandatory Website & Landing Page Defaults (8 Rules)
 When styling websites or landing pages, enforce: (1) one dominant headline + **one primary CTA** per hero with zero clutter; (2) strict **12-column grid** (\`grid-cols-12\`) across all breakpoints; (3) clean **3-tier type scale** (Display/Heading, Body, Label/Meta) only; (4) **one primary accent color** with neutral, quiet surfaces/borders/secondary text; (5) interactive **3D/WebGL** or high-craft hero centerpiece where appropriate instead of static boxes; (6) **staggered reveal** animations on headings/key content; (7) **scroll-linked motion** via GSAP ScrollTrigger or Framer Motion; (8) **tactile hover/active micro-interactions** on every button, card, and link.`;
 
+const THREEJS_SECTION = `## Mandatory 3D / WebGL Rendering Standards (User Defaults)
+
+Whenever building a 3D web scene or interactive WebGL experience, **never output flat, boxy, low-poly placeholders**. Apply these 8 technical techniques by default:
+
+1. **Procedural Geometry:** Sculpt curved, detailed meshes mathematically in code (\`ExtrudeGeometry\`, \`LatheGeometry\`, \`TubeGeometry\`, \`CatmullRomCurve3\`, vertex displacement, bevels) rather than leaving raw box/cylinder primitives.
+2. **PBR Materials:** Use \`MeshPhysicalMaterial\` / \`MeshStandardMaterial\` with proper roughness, metalness, clearcoat, glass transmission, and chrome reflections.
+3. **GPU Instancing:** Use \`InstancedMesh\` for any repeated environment elements (trees, grass, particles, props) to maintain 60fps performance.
+4. **Procedural Textures:** Generate surface detail (roads, gravel, noise, roughness maps) procedurally via shaders or canvas textures instead of flat colors.
+5. **Shadow Mapping:** Enable soft shadow maps with directional lighting angled to cast natural, grounded shadows.
+6. **Depth of Field:** Apply subtle post-processing Depth of Field so the primary 3D subject is sharp and the background falls off softly.
+7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
+8. **Emissive Materials:** Use emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.`;
+
 function log(msg) {
   console.log(msg);
 }
@@ -259,6 +272,18 @@ function main() {
     "### Mandatory Website & Landing Page Defaults (8 Rules)",
     "### Component Layer: shadcn/ui",
     `${UI_STYLING_SECTION}\n\n### Component Layer: shadcn/ui`
+  );
+  patchSkillIfPresent(
+    "threejs-fundamentals",
+    "## Mandatory 3D / WebGL Rendering Standards",
+    "## Quick Start",
+    `${THREEJS_SECTION}\n\n## Quick Start`
+  );
+  patchSkillIfPresent(
+    "threejs-react-three-fiber",
+    "## Mandatory 3D / WebGL Rendering Standards",
+    "## Quick Start",
+    `${THREEJS_SECTION}\n\n## Quick Start`
   );
 
   mergeMemory();
