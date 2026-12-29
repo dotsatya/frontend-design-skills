@@ -1,0 +1,111 @@
+{
+  "category": "frontend-development",
+  "description": "Frontend design, UI/UX, animation, WebGL/3D, QA, and full-stack skills referenced by rules/frontend-design.md",
+  "localSkills": [
+    "frontend-design",
+    "ui-registries-and-inspiration"
+  ],
+  "upstreamPackages": [
+    {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "UI/UX & Design Systems",
+      "skills": [
+        "ui-ux-pro-max",
+        "ui-styling",
+        "design",
+        "design-system",
+        "brand",
+        "banner-design",
+        "slides"
+      ]
+    },
+    {
+      "source": "pbakaus/impeccable",
+      "category": "Design Craft & Direction",
+      "skills": [
+        "impeccable"
+      ]
+    },
+    {
+      "source": "emilkowalski/skills",
+      "category": "UI Engineering, Motion & Polish",
+      "skills": [
+        "emil-design-eng",
+        "apple-design",
+        "pick-ui-library",
+        "prototype",
+        "ask-sonner",
+        "mobile-native",
+        "learn-taste",
+        "animate",
+        "choreograph",
+        "gestures",
+        "animation-performance",
+        "animation-vocabulary",
+        "find-animation-opportunities",
+        "improve-animations",
+        "review-animations",
+        "remove-animations",
+        "fix-layout-shift",
+        "break-ui"
+      ]
+    },
+    {
+      "source": "freshtechbro/claudedesignskills",
+      "category": "Framer Motion",
+      "skills": [
+        "motion-framer"
+      ]
+    },
+    {
+      "source": "greensock/gsap-skills",
+      "category": "GSAP & ScrollTrigger",
+      "skills": [
+        "gsap-core",
+        "gsap-react",
+        "gsap-frameworks",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-performance"
+      ]
+    },
+    {
+      "source": "CloudAI-X/threejs-skills",
+      "category": "Three.js & WebGL",
+      "skills": [
+        "threejs-fundamentals",
+        "threejs-react-three-fiber",
+        "threejs-geometry",
+        "threejs-materials",
+        "threejs-lighting",
+        "threejs-animation",
+        "threejs-shaders",
+        "threejs-postprocessing",
+        "threejs-textures",
+        "threejs-loaders",
+        "threejs-interaction",
+        "threejs-performance",
+        "threejs-asset-pipeline"
+      ]
+    },
+    {
+      "source": "anthropics/skills",
+      "category": "Browser Testing",
+      "skills": [
+        "webapp-testing"
+      ]
+    },
+    {
+      "source": "convex/agent-skills",
+      "category": "Full-Stack Components",
+      "skills": [
+        "convex-create-component"
+      ]
+    }
+  ],
+  "defaultPackages": {
+    "icons": "pulsoicon-react"
+  }
+}

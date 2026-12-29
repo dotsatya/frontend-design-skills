@@ -1,0 +1,36 @@
+{
+  "category": "frontend-development",
+  "description": "Antigravity Marketplace plugins used alongside frontend-design.md. Install/enable these from the Antigravity Plugins Marketplace (or ask your agent to recommend their cards).",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "marketplaceId": "antigravity-plugins-partners/plugin/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "purpose": "Engineering workflow (brainstorming, planning, TDD, debugging, verification)"
+    },
+    {
+      "name": "modern-web-guidance-plugin",
+      "marketplaceId": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
+      "repository": "https://github.com/GoogleChrome/modern-web-guidance",
+      "purpose": "Modern web platform APIs, CSS layout, performance, and accessibility patterns"
+    },
+    {
+      "name": "chrome-devtools-plugin",
+      "marketplaceId": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "purpose": "Chrome DevTools & Puppeteer live inspection, debugging, and Lighthouse/perf audits"
+    },
+    {
+      "name": "clerk",
+      "marketplaceId": "antigravity-plugins-partners/plugin/clerk",
+      "repository": "https://github.com/clerk/skills",
+      "purpose": "Authentication, organizations, billing, and webhooks for Next.js/React apps"
+    },
+    {
+      "name": "supabase",
+      "marketplaceId": "antigravity-plugins-partners/plugin/supabase",
+      "repository": "https://github.com/supabase-community/supabase-plugin",
+      "purpose": "Postgres schemas, auth, RLS policies, Edge Functions, and best practices"
+    }
+  ]
+}

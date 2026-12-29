@@ -1,0 +1,86 @@
+---
+trigger: always_on
+description: Frontend design & Next.js / React stack rule — mandatory anti-generic design standards, auto-setup, and always-on frontend/website skills.
+---
+
+# Frontend Design Standards, Default Next.js Stack & Skills Rules
+
+Whenever creating, designing, redesigning, animating, auditing, testing, or improving any website, landing page, or Next.js / React web application:
+
+## 1. Mandatory Website & Landing Page Design Standards (Non-Negotiable Default)
+**NEVER generate generic AI layouts** (no dual-CTA hero rows, no eyebrow-pill + stat-bar clichés, no generic SaaS card grids, no rainbow accents, no static placeholder boxes, no flat fade-only pages). Apply all **8 principles** below by default on every website or landing page unless the user explicitly overrides a principle for a specific project. Violating the letter (e.g., adding "just one" secondary hero button, extra font size, or a second accent hue) violates the rule. These standards supersede softer defaults in any downstream skill.
+
+1. **Visual Hierarchy:** Prioritize **one dominant headline** (`<h1>`) and **one primary CTA** per hero. Eliminate visual clutter, competing hero buttons, eyebrow pills, and redundant chrome.
+2. **12-Column Grid:** Enforce strict **12-column grid alignment** (`grid-cols-12` / `subgrid`) and consistent spacing rhythm across **all breakpoints** (mobile through desktop—map every column placement to 12-column spans instead of switching to unrelated `grid-cols-3`/`grid-cols-5` grids).
+3. **Type Scale:** Restrict typography strictly to a clean **3-tier scale**—**(1) Display/Heading**, **(2) Body**, **(3) Label/Meta**—via semantic tokens/classes instead of arbitrary font sizes (do not invent 6–9 intermediate sizes).
+4. **One Accent Color:** Use **a single primary accent color** across the interface. Keep all surrounding surfaces, borders, dividers, and secondary text **neutral and quiet** (no secondary marketing accent colors or multi-hue gradients).
+5. **WebGL / Interactive Hero:** Where appropriate, build an **interactive 3D/WebGL** (Three.js / React Three Fiber / custom shader / `@react-bits` WebGL) or high-craft interactive visual centerpiece in the hero instead of static boxes, flat mockups, or plain CSS gradient blobs.
+6. **Staggered Reveal:** Implement **staggered entrance animations** (letter-by-letter, word-by-word, or element-by-element via `@motion-primitives/text-effect`, Motion `staggerChildren`, or GSAP `SplitText`/staggers) for headings and key content—never reveal an entire headline or card collection as one flat block.
+7. **Scroll-Linked Motion:** Bind meaningful visual transitions (**lighting shifts, parallax, scale/clip/section morphs**) directly to **scroll progress** using **GSAP ScrollTrigger** (`scrub`) or **Framer Motion** (`useScroll` + `useTransform`), not just static `whileInView` fades.
+8. **Micro-Interactions:** Ensure **every button, card, and link** has tactile hover and active feedback (**magnetic pull, light sweep/sheen, scale detent, underline sweep, or state transition**), gated cleanly with `prefers-reduced-motion` support and accessible `focus-visible` states.
+
+### Pre-Delivery Anti-Generic Gate
+Before delivering any website or landing page, verify:
+- [ ] Hero contains **1** dominant headline and **1** primary CTA (zero secondary hero buttons).
+- [ ] Layout uses strict **12-column** grid alignment across every breakpoint.
+- [ ] All text uses strictly the **3-tier** type scale (Display/Heading, Body, Label/Meta).
+- [ ] Palette uses **1** primary accent color; all surfaces, borders, and secondary text are neutral/quiet.
+- [ ] Hero uses an interactive 3D/WebGL or high-craft centerpiece (where appropriate), not static boxes.
+- [ ] Headings and key content animate with staggered reveals (letter/word/element).
+- [ ] Meaningful transitions are bound to scroll progress (`ScrollTrigger` or `useScroll`/`useTransform`).
+- [ ] Every button, card, and link has tactile hover + active feedback.
+
+## 2. Stack & Auto-Setup
+Automatically ensure these dependencies and setups are configured without asking the user to run manual terminal commands:
+
+1. **Icons (Animated by Default):**
+   - Always use `pulsoicon-react` (drop-in animated replacement for `lucide-react` with identical icon names/props) for UI icons.
+   - Check `package.json` first; if `pulsoicon-react` is missing, automatically run `npm install pulsoicon-react`. Only install `lucide-react` if an external component explicitly requires it.
+
+2. **UI, Registries & Motion Setup (shadcn + Animated Component Registries + Inspiration Sites):**
+   - Check `components.json`; if missing in a Next.js + Tailwind project, initialize shadcn non-interactively (`npx shadcn@latest init -d`) and register these third-party shadcn registries in `registries`:
+     - `"@react-bits": "https://reactbits.dev/r/{name}.json"` (https://github.com/DavidHDev/react-bits)
+     - `"@shadcn-space": "https://shadcnspace.com/r/{name}.json"` (https://github.com/shadcnspace/shadcnspace)
+     - `"@aceternity": "https://ui.aceternity.com/registry/{name}.json"` (https://ui.aceternity.com/)
+     - `"@magicui": "https://magicui.design/r/{name}.json"` (https://github.com/magicuidesign/magicui)
+     - `"@motion-primitives": "https://motion-primitives.com/c/{name}.json"` (https://github.com/ibelick/motion-primitives)
+   - Use `@react-bits` (TS + Tailwind variants), `@shadcn-space`, `@aceternity`, `@magicui`, and `@motion-primitives` selectively for hero backgrounds, animated headlines, interactive cards, marquees, bento grids, and scroll-driven sections, and automatically install required peer packages (`motion`, `gsap`, `three`, etc.) when adding components.
+   - Before scaffolding pages or animated UI sections, consult the `ui-registries-and-inspiration` skill and draw non-generic layout, component, and motion ideas from:
+     - **MotionSites** (`https://motionsites.ai/` — and `motionsites` MCP when available)
+     - **21st.dev** (`https://21st.dev/`)
+     - **Godly** (`https://godly.website/`)
+     - **GSAP Showcase** (`https://gsap.com/showcase`)
+
+3. **Standard Quality Checks:**
+   - Ensure responsive mobile/desktop layouts and verify zero TypeScript, ESLint, or Next.js build errors before finishing.
+
+## 3. Always-On Frontend & Website Skills
+Automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+
+1. **UI/UX Design, Craft & Component Architecture:**
+   - Read `frontend-design` and `ui-ux-pro-max` for the mandatory 8-principle design standards, design intelligence (product palettes, font pairings, UX guidelines, chart types, and stack-specific UI implementation), and `ui-styling` for accessible shadcn/ui + Tailwind CSS styling and dark mode.
+   - Read `impeccable` for overall design direction, visual hierarchy, layout, typography, color, UX copy, accessibility, responsive behavior, and `DESIGN.md` / design tokens; use `design` and `design-system` for brand identity, three-layer token architecture, and component specs, and `brand` / `banner-design` / `slides` when creating branded assets, hero banners, or HTML presentations.
+   - Read `emil-design-eng` for interaction polish (press/hover states, popover origin, tooltip timing, clip-path techniques, drag details) and `apple-design` for fluid physical motion, translucent depth, and reduced-motion.
+   - Use `pick-ui-library` when choosing React/UI libraries; use `prototype` when exploring multiple genuinely different UI directions behind a live picker; use `ask-sonner` for toast notifications; use `mobile-native` when optimizing web apps for mobile/touch/PWA; use `learn-taste` to persist user design corrections into rules or `DESIGN.md`.
+
+2. **Web Animation, Gestures & Motion Performance:**
+   - Prefer one animation library per project (`motion` / Framer Motion for React UI, state transitions, and micro-interactions; `gsap` for heavy scroll-scrubbed/pinned timelines like exploded product views) unless a specific component requires the other.
+   - Read `animate` when building web animations from scratch and `choreograph` when coordinating multi-element sequences, staggers, hero entrances, or view swaps.
+   - Read `motion-framer` when implementing React / Framer Motion animations (variants, hover/tap/drag gestures, layout animations, `AnimatePresence`, spring physics, and scroll-based effects).
+   - Combine the `gsap-*` skills (`gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`) whenever using GSAP (`useGSAP`, timelines, ScrollTrigger, Flip/Draggable/SplitText plugins, or GSAP performance tuning).
+   - Read `gestures` for drag, swipe, fling, bottom sheets, or pull-to-refresh interactions.
+   - Use `animation-performance` to keep animations on composite-only properties within frame budget, `animation-vocabulary` to name motion effects, and `find-animation-opportunities` / `improve-animations` / `review-animations` / `remove-animations` when auditing or refining existing motion.
+
+3. **3D Web & Interactive Graphics (when 3D/WebGL/WebGPU is used):**
+   - Combine the `threejs-*` skills (`threejs-fundamentals`, `threejs-react-three-fiber`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`) for any 3D web scene, shader, or R3F component.
+
+4. **Layout Stability, Edge-Case Hardening & QA:**
+   - Use `fix-layout-shift` to eliminate CLS and loading/interaction jumps.
+   - Use `break-ui` to stress-test components against worst-case data (long strings, missing fields, extreme numbers, non-Latin text, emoji).
+   - Use `webapp-testing` (Playwright) to verify live UI behavior, capture screenshots, and inspect console logs.
+
+5. **Auth & Database / Backend (when building full-stack web apps):**
+   - Use `clerk` (and its framework-specific skills such as `clerk-nextjs-patterns`, `clerk-react-patterns`, `clerk-custom-ui`, `clerk-orgs`, `clerk-billing`, `clerk-testing`) for authentication/billing, `supabase` + `supabase-postgres-best-practices` for Postgres/Supabase schemas, RLS, and queries, and `convex-create-component` when building reusable Convex components or isolated backend modules.
+
+6. **Engineering Workflow & Verification (Superpowers — `obra/superpowers`):**
+   - Follow the `superpowers` plugin/skills workflow (`using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `dispatching-parallel-agents`, `writing-skills`) when planning features, debugging issues, implementing changes, and verifying work before completion.
