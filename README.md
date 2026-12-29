@@ -1,35 +1,33 @@
 # frontend-design-skills
 
-Portable **Frontend Development & Design** setup for **Antigravity** (and compatible AI coding agents like Claude Code, Codex, and Cursor).
+Portable **Frontend Development, UI/UX, Animation & 3D WebGL** setup for **Antigravity** (and compatible AI coding agents like Claude Code, Codex, and Cursor).
 
-Contains your always-on `frontend-design` rule, mandatory 8-principle anti-generic design standards, custom local skills, upstream skill manifest (`npx skills`), frontend MCP server config (`shadcn` + `motionsites`), shadcn component registries, and recommended Antigravity plugins.
-
-> **Scope:** Strictly **frontend development & UI/UX design** only. Non-frontend categories (video, Android, docs, etc.) belong in separate repositories.
+> **Scope:** Strictly **frontend development, UI/UX, animation, and 3D/WebGL** only. Video editing skills live separately in [`video-editing-skills`](https://github.com/dotsatya/video-editing-skills).
 
 ---
 
-## Option A — Paste to Your AI Agent (Easiest for Friends)
+## Quick Start
 
-Copy this repo URL and paste the prompt from [INSTALL_PROMPT.md](./INSTALL_PROMPT.md) directly into Antigravity (or your coding agent):
+### Option A — Paste to Your AI Agent (Easiest)
+
+Paste this prompt directly into Antigravity (or your coding agent):
 
 ```text
 Clone https://github.com/dotsatya/frontend-design-skills.git into a temporary or scratch folder, follow INSTALL_PROMPT.md, and install all frontend rules, skills, memory, and MCP servers globally on my machine. Then tell me which Antigravity Marketplace plugins to enable.
 ```
 
----
-
-## Option B — One-Command Install
+### Option B — One-Command Install
 
 Requires **Git** and **Node.js (v18+)**.
 
-### Windows (PowerShell)
+**Windows (PowerShell):**
 ```powershell
 git clone https://github.com/dotsatya/frontend-design-skills.git
 cd frontend-design-skills
 .\scripts\install.ps1
 ```
 
-### macOS / Linux (Bash)
+**macOS / Linux (Bash):**
 ```bash
 git clone https://github.com/dotsatya/frontend-design-skills.git
 cd frontend-design-skills
@@ -37,95 +35,254 @@ chmod +x scripts/install.sh
 ./scripts/install.sh
 ```
 
-### What the installer configures
-1. **Always-On Rule:** Copies `rules/frontend-design.md` to `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`).
-2. **Global Memory:** Safely merges `memory/GEMINI.md` into `~/.gemini/GEMINI.md` inside `<!-- frontend-design-skills:start/end -->` markers without overwriting your existing notes.
-3. **Custom Local Skills:** Installs `skills/frontend-design`, `skills/ui-registries-and-inspiration`, `skills/animated-web-extras` (Lenis, Swiper, LottieFiles), and `skills/design-and-prototyping` (Figma, Google Stitch) into `~/.gemini/config/skills/` and `~/.agents/skills/` (loaded **on demand** only when needed).
-4. **Upstream Frontend Skills (`npx skills add`):** Installs all skills listed in `manifests/skills.json` (UI/UX Pro Max, Impeccable, Emil Kowalski motion/polish skills, Framer Motion, GSAP, Lottie, Spline, Web3D, Three.js, Google Stitch, Playwright `webapp-testing`, Convex components) and applies the 8-rule standards header to `ui-ux-pro-max`, `ui-styling`, `threejs-fundamentals`, and `threejs-react-three-fiber`.
-5. **Frontend MCP Servers:** Merges `shadcn` and `motionsites` into `~/.gemini/antigravity/mcp_config.json` (preserving existing MCP servers and creating a `.bak` backup).
-6. **Plugins:** Prints the Marketplace plugin IDs from `manifests/plugins.json` (`superpowers`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `figma`, `stitch`, `clerk`, `supabase`) so you can enable them in Antigravity's Plugins tab.
+---
+
+## What Is Included vs. Installed After Setup
+
+| Badge | Meaning |
+| :--- | :--- |
+| **Included in Repo** | Stored directly inside this repository (`rules/`, `memory/`, `skills/`) and copied to `~/.gemini/` + `~/.agents/skills/` |
+| **Auto-Installed** | Downloaded & configured automatically when you run `install.ps1` / `install.sh` (from `manifests/`) |
+| **Optional / Manual** | Requires your own API key, Antigravity Marketplace click, or opt-in install |
 
 ---
 
-## Included Libraries, Registries & Tools (Progressive Disclosure)
+## 1. Always-On Rules & Global Memory *(Included in Repo → Auto-Loaded)*
 
-Core layout & design rules load on every turn; specialized library skills load **only when you mention animated sites, 3D/Spline, or Figma/Stitch**:
+These load automatically on **every prompt** so normal requests (e.g. *"make a luxury website"*, *"build a realistic 3D product page"*, *"make it professional"*) automatically enforce all standards without memorizing keywords.
 
-| Category | Tools / Sites | How Loaded |
-| --- | --- | --- |
-| **UI Components & Registries** | `ui.shadcn.com`, `reactbits.dev`, `ui.aceternity.com`, `motionsites.ai`, `21st.dev`, `lumette.ai` *(paid)*, `magicui.design`, `shadcnspace.com`, `motion-primitives.com` | `ui-registries-and-inspiration` + `shadcn` / `motionsites` MCP (+ optional MCPs in `manifests/mcp-servers.optional.json`) |
-| **React, Next.js & UI Craft** | `ui-ux-pro-max`, `impeccable`, `emilkowalski/skills`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-composition-patterns`, `web-design-guidelines`, `anthropic-frontend-design`, `convex-create-component` | Core + on-demand skills in `manifests/skills.json` |
-| **Animated Page & Scroll** | `swiperjs.com`, `lottiefiles.com`, `rive.app`, `lenis.dev`, `animejs.com`, `react-spring.dev`, `auto-animate.formkit.com` | Conditional on-demand (`animated-web-extras`, `lottie-animations`, `rive-interactive`, `animejs`, `react-spring-physics`) |
-| **Animation & 3D Libraries** | `gsap.com`, `threejs.org` / R3F, `spline.design` | Conditional on-demand (`gsap-*`, `threejs-*`, `spline-interactive`, `web3d-integration-patterns`) |
-| **Design & Prototyping** | `figma.com`, `stitch.withgoogle.com` | Conditional on-demand (`design-and-prototyping`, `google-labs-code/stitch-skills`, Figma & Stitch plugins) |
-| **Engineering Workflow** | `obra/superpowers` (`antigravity-plugins-partners/plugin/superpowers`) | Antigravity plugin (`manifests/plugins.json`) |
-
-### Optional Tools & Reference Links
-- **Optional MCP Servers (`manifests/mcp-servers.optional.json`):** `21st-dev/magic-mcp`, `Jpisnice/shadcn-ui-mcp-server`, `ceorkm/reactbits-mcp-server` (`duolabstech/react-bits-mcp-server`), and `stitch` MCP (`https://stitch.googleapis.com/mcp`).
-- **Optional Skill (`Leonxlnx/taste-skill` → `design-taste-frontend`):** Installed separately (`npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -g`) rather than auto-installed in `manifests/skills.json` because `skills.sh` flags it with a security audit warning (`Gen Agent Trust Hub: Critical` / `Snyk: Medium` due to `scripts/look.mjs` and external URL lists).
-- **Frontend Skills & MCP Reference Doc:** [Google Doc Reference](https://docs.google.com/document/d/1_AEG8T3mCzrdQvXD6UDcN8zPZPiMMaIkAeOZwQWegDY/mobilebasic)
+1. **`rules/frontend-design.md`** (`trigger: always_on`) — Enforces the 8 Website Design Standards, 8 3D/WebGL Rendering Standards, `pulsoicon-react` default icons, `shadcn` registries, and progressive skill routing.
+2. **`memory/GEMINI.md`** — Merged safely into `~/.gemini/GEMINI.md` inside `<!-- frontend-design-skills:start/end -->` markers without overwriting your existing notes.
 
 ---
 
-## The 8 Mandatory Design Standards (Always Active)
+## 2. Bundled Local Skills *(Included in Repo → Copied Globally)*
 
-1. **Visual Hierarchy:** One dominant headline (`<h1>`) and **one primary CTA** per hero; zero visual clutter or competing hero buttons.
-2. **12-Column Grid:** Strict `grid-cols-12` alignment and consistent spacing across **all** breakpoints.
-3. **Type Scale:** Clean **3-tier** scale (**Display/Heading**, **Body**, **Label/Meta**) only.
+| # | Skill | Load Mode | Purpose |
+| :--- | :--- | :--- | :--- |
+| 1 | `skills/frontend-design` | Core | Enforces the 8 Web UI + 8 3D/WebGL anti-generic standards & pre-delivery gate |
+| 2 | `skills/ui-registries-and-inspiration` | Core | Routes to the 5 shadcn registries (`@react-bits`, `@aceternity`, `@magicui`, `@motion-primitives`, `@shadcn-space`) and inspiration galleries |
+| 3 | `skills/animated-web-extras` | On-Demand | Guides **Lenis**, **Swiper**, **LottieFiles**, and **AutoAnimate** when building animated sites |
+| 4 | `skills/design-and-prototyping` | On-Demand | Guides **Figma** and **Google Stitch** design-to-code workflows |
+
+---
+
+## 3. Frontend & Design Skills *(Auto-Installed via `manifests/skills.json`)*
+
+1. **Anthropic Frontend Design (`anthropic-frontend-design`)** — *Auto-Installed* (renamed so it coexists with your 8-rule `frontend-design` skill)
+   - **Use:** Official Anthropic skill for strong, non-generic aesthetic direction
+   - **GitHub:** https://github.com/anthropics/skills
+2. **UI UX Pro Max (`ui-ux-pro-max`, `ui-styling`, `design`, `design-system`, `brand`, `banner-design`, `slides`)** — *Auto-Installed*
+   - **Use:** Color palettes, font pairings, UX guidelines, shadcn/Tailwind styling, and token architecture (patched with the 8-rule header)
+   - **GitHub:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+3. **Impeccable (`impeccable`)** — *Auto-Installed*
+   - **Use:** Fix generic AI-looking layouts, weak typography/color hierarchy, accessibility/responsive bugs, and inconsistent UI patterns
+   - **GitHub:** https://github.com/pbakaus/impeccable
+4. **Emil Kowalski UI & Motion Skills (`emil-design-eng`, `apple-design`, `animate`, `choreograph`, `gestures`, `animation-performance`, `animation-vocabulary`, `find-animation-opportunities`, `improve-animations`, `review-animations`, `remove-animations`, `fix-layout-shift`, `break-ui`, `pick-ui-library`, `prototype`, `ask-sonner`, `mobile-native`, `learn-taste`)** — *Auto-Installed*
+   - **Use:** Interaction polish, timing/easing, CLS elimination, worst-case UI stress testing, and Apple-grade motion craft
+   - **GitHub:** https://github.com/emilkowalski/skills
+5. **Vercel React & Next.js Skills (`vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-composition-patterns`, `web-design-guidelines`)** — *Auto-Installed*
+   - **Use:** Performance, rendering, React 19 composition, React Native/Expo, and Web Interface Guidelines audits
+   - **GitHub:** https://github.com/vercel-labs/agent-skills
+6. **Motion / Framer, Lottie, Rive, Anime.js, React Spring, Spline & Web3D (`motion-framer`, `animejs`, `react-spring-physics`, `lottie-animations`, `rive-interactive`, `spline-interactive`, `web3d-integration-patterns`)** — *Auto-Installed (On-Demand)*
+   - **Use:** React/Framer Motion, Anime.js timelines, React Spring physics, Lottie, Rive state machines, Spline 3D, and multi-library 3D architectures
+   - **GitHub:** https://github.com/freshtechbro/claudedesignskills
+7. **GSAP Suite (`gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`)** — *Auto-Installed (On-Demand)*
+   - **Use:** GSAP timelines, ScrollTrigger pinned/scrubbed scroll choreography, SplitText, Flip, and performance tuning
+   - **GitHub:** https://github.com/greensock/gsap-skills
+8. **Three.js & React Three Fiber (`threejs-fundamentals`, `threejs-react-three-fiber`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`)** — *Auto-Installed (On-Demand)*
+   - **Use:** Interactive 3D scenes, WebGL/WebGPU graphics, PBR materials, instancing, and shaders (patched with the 8-rule 3D header)
+   - **GitHub:** https://github.com/CloudAI-X/threejs-skills
+9. **Google Stitch Skills (`design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`)** — *Auto-Installed (On-Demand)*
+   - **Use:** Synthesize `DESIGN.md` tokens, enhance Stitch prompts, and build iteratively from Stitch screens
+   - **GitHub:** https://github.com/google-labs-code/stitch-skills
+10. **Playwright Browser Testing (`webapp-testing`)** — *Auto-Installed (On-Demand)*
+    - **Use:** Live UI verification, screenshots, and console log checks
+    - **GitHub:** https://github.com/anthropics/skills
+11. **Convex Create Component (`convex-create-component`)** — *Auto-Installed (On-Demand)*
+    - **Use:** Reusable Convex backend components with isolated tables and APIs
+    - **GitHub:** https://github.com/get-convex/agent-skills
+12. **Design Taste Frontend (`design-taste-frontend`)** — *Optional (Manual Opt-In)*
+    - **Use:** Higher-taste frontend art direction and visual polish
+    - **GitHub:** https://github.com/Leonxlnx/taste-skill
+    - **Install manually:** `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -g` *(kept opt-in because `skills.sh` flags `scripts/look.mjs` / `library/sites.json` in its security audit)*
+13. **Frontend Design Skills & MCP Servers (Reference Doc)**
+    - **Link:** https://docs.google.com/document/d/1_AEG8T3mCzrdQvXD6UDcN8zPZPiMMaIkAeOZwQWegDY/mobilebasic
+
+---
+
+## 4. Frontend Design MCP Servers
+
+### Auto-Configured (`manifests/mcp-servers.json`)
+Merged automatically into `~/.gemini/antigravity/mcp_config.json` (with `.bak` backup):
+
+1. **shadcn MCP (`shadcn`)**
+   - **Config:** `npx shadcn@latest mcp`
+   - **Use:** Browse, search, and install official shadcn/ui components, blocks, and templates in Next.js/React
+   - **GitHub:** https://github.com/shadcn-ui/ui
+2. **MotionSites MCP (`motionsites`)**
+   - **Config:** `https://motionsites.ai/api/mcp` *(requires account/auth header)*
+   - **Use:** Animated landing-page sections, interactive hero layouts, and motion UI templates
+   - **Website:** https://motionsites.ai/ · **GitHub:** https://github.com/Motionsites-AI/claude-skill
+
+### Optional MCP Templates (`manifests/mcp-servers.optional.json`)
+Require API keys or optional setup — copy desired entries into `~/.gemini/antigravity/mcp_config.json`:
+
+3. **21st.dev Magic MCP (`21st-dev-magic`)**
+   - **Use:** Search and generate animated React/Tailwind UI components from 21st.dev (`API_KEY`)
+   - **Website:** https://21st.dev/ · **GitHub:** https://github.com/21st-dev/magic-mcp
+4. **shadcn-ui MCP Server (`shadcn-ui-server`)**
+   - **Use:** Fetch and use shadcn/ui component definitions
+   - **GitHub:** https://github.com/Jpisnice/shadcn-ui-mcp-server
+5. **React Bits MCP (`reactbits`)**
+   - **Use:** Access 135+ animated React components, backgrounds, text animations, and cursor effects (`Magnet`, `Aurora`, `BlurText`)
+   - **GitHub:** https://github.com/ceorkm/reactbits-mcp-server · **Alt:** https://github.com/duolabstech/react-bits-mcp-server
+6. **Google Stitch MCP (`stitch`)**
+   - **Use:** Connect to Stitch projects (`STITCH_API_KEY` via `X-Goog-Api-Key`)
+   - **Website:** https://stitch.withgoogle.com/
+
+---
+
+## 5. Animated UI Component Registries (`shadcn`)
+
+Configured in `manifests/components.registries.json` for every Next.js project's `components.json`:
+
+1. **Magic UI (`@magicui`)** — https://magicui.design/ · Registry: `https://magicui.design/r/{name}.json` · GitHub: https://github.com/magicuidesign/magicui
+   - *Use:* Animated landing page sections, marquees, beams, borders, and micro-interactions
+2. **Aceternity UI (`@aceternity`)** — https://ui.aceternity.com/ · Registry: `https://ui.aceternity.com/registry/{name}.json`
+   - *Use:* Scroll parallax, 3D cards, bento grids, spotlights, and beams
+3. **React Bits (`@react-bits`)** — https://reactbits.dev/ · Registry: `https://reactbits.dev/r/{name}.json` · GitHub: https://github.com/DavidHDev/react-bits
+   - *Use:* Animated hero backgrounds, text effects, interactive cards, and WebGL/shader components
+4. **Motion Primitives (`@motion-primitives`)** — https://motion-primitives.com/ · Registry: `https://motion-primitives.com/c/{name}.json` · GitHub: https://github.com/ibelick/motion-primitives
+   - *Use:* Clean Framer Motion primitives, text effects, morphing dialogs, and scroll reveals
+5. **Shadcn Space (`@shadcn-space`)** — https://shadcnspace.com/ · Registry: `https://shadcnspace.com/r/{name}.json` · GitHub: https://github.com/shadcnspace/shadcnspace
+   - *Use:* Ready-made shadcn blocks, hero/pricing/feature sections, and dashboards
+
+---
+
+## 6. UI Component Libraries & Inspiration Galleries
+
+### Active Core Sources (`ui-registries-and-inspiration` + `shadcn` / `motionsites`)
+1. **shadcn/ui** — https://ui.shadcn.com/ — Accessible UI primitives (default component base)
+2. **React Bits** — https://reactbits.dev/ — Animated React & WebGL components
+3. **Aceternity UI** — https://ui.aceternity.com/ — Animated hero & scroll components
+4. **MotionSites** — https://motionsites.ai/ — Animated UI sections & templates (`motionsites` MCP)
+5. **21st.dev** — https://21st.dev/ — Community gallery of animated React/Tailwind components & websites
+6. **Lumette AI *(Paid)*** — https://lumette.ai/ — Paid cinematic 3D & animated website kits
+7. **Godly** — https://godly.website/ — Curated inspiration for modern, heavily animated websites
+8. **GSAP Showcase** — https://gsap.com/showcase — Real-world ScrollTrigger sites, horizontal row scrolling & pinned timelines
+
+### Additional UI Reference Catalog *(Browser / Manual Reference)*
+- **Radix UI** (`https://radix-ui.com/` — unstyled accessible primitives), **DaisyUI** (`https://daisyui.com/` — Tailwind component library), **MUI** (`https://mui.com/material-ui/all-components/`), **Ant Design** (`https://ant.design/components/overview/`), **Chakra UI** (`https://chakra-ui.com/showcase`), **OriginKit** (`https://originkit.dev/` — interactive micro-components), **PrebuiltUI** (`https://prebuiltui.com/components` — Tailwind UI templates), **react-snowfall** (`https://www.npmjs.com/package/react-snowfall`), **Skiper UI** (`https://skiper-ui.com/` — Freemium/Paid uncommon shadcn components), **Aniq UI** (`https://www.aniq-ui.com/` — Paid Next.js dashboard templates).
+
+---
+
+## 7. Animated Page, Scroll & Motion Libraries *(Loaded On Demand)*
+
+All 10 modern web animation libraries + carousels are covered via conditional skills (loaded only when building animated/3D pages):
+
+| # | Library | Website | Skill / Registry Coverage |
+| :--- | :--- | :--- | :--- |
+| 1 | **GSAP** | https://gsap.com/ | `gsap-core`, `gsap-react`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-performance` |
+| 2 | **Lenis** | https://www.lenis.dev/ | `animated-web-extras` (`lenis` synced with ScrollTrigger / Framer Motion) |
+| 3 | **Motion.dev (Framer Motion)** | https://motion.dev/ | `motion-framer`, `choreograph`, `animate` |
+| 4 | **React Bits** | https://reactbits.dev/ | `@react-bits` shadcn registry + `ui-registries-and-inspiration` |
+| 5 | **Anime.js** | https://animejs.com/ | `animejs` (`freshtechbro/claudedesignskills`) |
+| 6 | **React Spring** | https://www.react-spring.dev/ | `react-spring-physics` (`freshtechbro/claudedesignskills`) |
+| 7 | **AutoAnimate** | https://auto-animate.formkit.com/ | `animated-web-extras` (`@formkit/auto-animate`) |
+| 8 | **Rive** | https://rive.app/ | `rive-interactive` (`freshtechbro/claudedesignskills`) |
+| 9 | **Motion Primitives** | https://motion-primitives.com/ | `@motion-primitives` shadcn registry + `ui-registries-and-inspiration` |
+| 10 | **Magic UI** | https://magicui.design/ | `@magicui` shadcn registry + `ui-registries-and-inspiration` |
+| 11 | **Swiper** | https://swiperjs.com/ | `animated-web-extras` (touch slider carousel) |
+| 12 | **LottieFiles** | https://lottiefiles.com/ | `lottie-animations` + `animated-web-extras` (`@lottiefiles/dotlottie-react`) |
+
+- **Additional Scroll/Transition References:** Locomotive Scroll (`https://scroll.locomotive.ca/`), Finsweet (`https://finsweet.com/`), Barba.js (`https://barba.js.org/`).
+
+---
+
+## 8. 3D WebGL & Design Libraries *(Loaded On Demand)*
+
+1. **Three.js / React Three Fiber** (`https://threejs.org/`) — `threejs-*` (13 skills) + `web3d-integration-patterns` *(Auto-Installed)*
+2. **Spline** (`https://spline.design/`) — `spline-interactive` (`@splinetool/react-spline`) *(Auto-Installed)*
+3. **Additional 3D References:** ThreeUI (`https://threeui.com/browse?sort=recent`), GetLayers AI (`https://www.getlayers.ai/templates` — Freemium/Paid).
+
+---
+
+## 9. Design & Prototyping *(Loaded On Demand)*
+
+1. **Figma** (`https://www.figma.com/`) — `design-and-prototyping` skill + Antigravity **Figma** plugin (`antigravity-plugins-partners/plugin/figma`)
+2. **Google Stitch** (`https://stitch.withgoogle.com/`) — `design-and-prototyping` + `google-labs-code/stitch-skills` (`design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`) + Antigravity **Stitch Design** plugin (`antigravity-plugins-official/plugin/stitch`)
+
+---
+
+## 10. Engineering Workflow & Full-Stack Plugins *(Antigravity Marketplace — `manifests/plugins.json`)*
+
+Enable these in Antigravity's **Plugins / Marketplace** tab:
+
+1. **Superpowers (`antigravity-plugins-partners/plugin/superpowers`)** — https://github.com/obra/superpowers
+   - *Included skills:* `using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `dispatching-parallel-agents`, `subagent-driven-development`, `using-git-worktrees`, `finishing-a-development-branch`, `writing-skills`, `diagnosing-superpowers`
+2. **Modern Web Guidance (`antigravity-plugins-official/plugin/modern-web-guidance-plugin`)** — Modern web platform APIs, CSS layout, INP, View Transitions, and accessibility
+3. **Chrome DevTools (`antigravity-plugins-official/plugin/chrome-devtools-plugin`)** — Live browser automation, debugging, and Lighthouse/performance audits
+4. **Figma (`antigravity-plugins-partners/plugin/figma`)** — Figma-to-code and Code Connect workflows
+5. **Stitch Design (`antigravity-plugins-official/plugin/stitch`)** — Google Stitch live canvas integration
+6. **Clerk (`antigravity-plugins-partners/plugin/clerk`)** — Authentication, organizations, billing, and webhooks
+7. **Supabase (`antigravity-plugins-partners/plugin/supabase`)** — Postgres schemas, RLS policies, auth, and Edge Functions
+
+---
+
+## 11. Mandatory Design & 3D Rendering Standards (Always Active)
+
+### Website & Landing Page Standards (8 Rules)
+1. **Visual Hierarchy:** 1 dominant headline (`<h1>`) and 1 primary CTA per hero; zero clutter or redundant buttons.
+2. **12-Column Grid:** Strict `grid-cols-12` alignment and consistent spacing across all breakpoints.
+3. **Type Scale:** Clean 3-tier scale (**Display/Heading**, **Body**, **Label/Meta**) only.
 4. **One Accent Color:** Single primary accent color; neutral, quiet surfaces, borders, and secondary text.
-5. **WebGL / Interactive Hero:** Where appropriate, interactive 3D/WebGL or high-craft visual centerpiece in the hero instead of static boxes.
-6. **Staggered Reveal:** Staggered entrance animations (letter-by-letter, word-by-word, or element-by-element) for headings and key content.
-7. **Scroll-Linked Motion:** Meaningful transitions (lighting shifts, parallax, section morphs) bound directly to scroll progress via GSAP ScrollTrigger or Framer Motion.
+5. **WebGL / Interactive Hero:** Where appropriate, interactive 3D/WebGL or high-craft centerpiece instead of static boxes.
+6. **Staggered Reveal:** Letter/word/element staggered entrance animations for headings and key content.
+7. **Scroll-Linked Motion:** Meaningful transitions (lighting shifts, parallax, section morphs) bound to scroll progress via GSAP ScrollTrigger or Framer Motion.
 8. **Micro-Interactions:** Tactile hover and active feedback (magnetic pull, light sweep, scale, or state transition) on every button, card, and link.
 
----
-
-## The 8 Mandatory 3D / WebGL Rendering Standards (Three.js / R3F)
-
+### 3D / WebGL Rendering Standards (8 Rules — Three.js / R3F)
 1. **Procedural Geometry:** Sculpt curved, detailed meshes mathematically in code rather than leaving raw box/cylinder primitives.
-2. **PBR Materials:** Use `MeshPhysicalMaterial` / `MeshStandardMaterial` with calibrated roughness, metalness, clearcoat, glass transmission, and chrome reflections.
-3. **GPU Instancing:** Use `InstancedMesh` for repeated environment elements (trees, grass, particles, props) to maintain 60fps performance.
-4. **Procedural Textures:** Generate surface detail (roads, gravel, noise, roughness maps) procedurally via shaders or canvas textures instead of flat colors.
-5. **Shadow Mapping:** Enable soft shadow maps with directional lighting angled to cast natural, grounded shadows.
-6. **Depth of Field:** Apply subtle post-processing Depth of Field so the primary 3D subject is sharp and the background falls off softly.
-7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
-8. **Emissive Materials:** Use emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.
+2. **PBR Materials:** `MeshPhysicalMaterial` / `MeshStandardMaterial` with calibrated roughness, metalness, clearcoat, glass transmission, and chrome reflections.
+3. **GPU Instancing:** `InstancedMesh` for repeated environment elements (trees, grass, particles, props) at 60fps.
+4. **Procedural Textures:** Code-generated surface detail (roads, gravel, noise, roughness maps) via shaders or canvas textures.
+5. **Shadow Mapping:** Soft shadow maps with directional lighting angled for natural, grounded shadows.
+6. **Depth of Field:** Subtle post-processing Depth of Field so the primary 3D subject is sharp and the background falls off softly.
+7. **Scroll Animation:** Choreographed camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
+8. **Emissive Materials:** Emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.
 
 ---
 
-## Repository Layout
+## 12. Repository Layout & Maintainer Workflow
 
 ```text
 frontend-design-skills/
 ├── README.md
 ├── INSTALL_PROMPT.md                  # Copy-paste instructions & checklist for AI agents
 ├── rules/
-│   └── frontend-design.md             # Always-on global rule (8 standards + stack + skill pointers)
+│   └── frontend-design.md             # Always-on global rule (8 Web + 8 3D standards + skill pointers)
 ├── memory/
 │   └── GEMINI.md                      # Global memory snippet
 ├── skills/
 │   ├── frontend-design/               # Dedicated 8-rule web + 3D skill
-│   ├── ui-registries-and-inspiration/ # shadcn, React Bits, Aceternity, MotionSites, 21st.dev, Lumette
-│   ├── animated-web-extras/           # Conditional skill: Lenis, Swiper, LottieFiles
-│   └── design-and-prototyping/        # Conditional skill: Figma & Google Stitch
+│   ├── ui-registries-and-inspiration/ # shadcn registries & animation galleries
+│   ├── animated-web-extras/           # On-demand: Lenis, Swiper, LottieFiles, AutoAnimate
+│   └── design-and-prototyping/        # On-demand: Figma & Google Stitch
 ├── manifests/
-│   ├── skills.json                    # Upstream frontend skills installed via `npx skills add`
-│   ├── plugins.json                   # Recommended Antigravity Marketplace frontend plugins
-│   ├── mcp-servers.json               # Frontend MCP servers (shadcn, motionsites)
+│   ├── skills.json                    # Upstream skills installed via `npx skills add`
+│   ├── plugins.json                   # Recommended Antigravity Marketplace plugins
+│   ├── mcp-servers.json               # Auto-merged MCP servers (shadcn, motionsites)
 │   ├── mcp-servers.optional.json      # Optional MCP servers (21st.dev, shadcn-ui, React Bits, Stitch)
 │   └── components.registries.json     # Next.js components.json registries snippet
 └── scripts/
     ├── configure-antigravity.mjs      # Cross-platform installer core
     ├── install.ps1                    # Windows PowerShell entrypoint
     ├── install.sh                     # macOS/Linux bash entrypoint
-    └── sync-from-local.ps1            # Maintainer helper: sync local edits back to this repo
+    └── sync-from-local.ps1            # Maintainer helper: sync local edits back to repo
 ```
 
----
-
-## Updating This Repository (Maintainer Workflow)
-
-Whenever you update your local `~/.gemini/config/rules/frontend-design.md`, `~/.gemini/GEMINI.md`, or local frontend skills on Windows:
+Whenever you update your local `~/.gemini/config/rules/frontend-design.md`, `~/.gemini/GEMINI.md`, or custom local skills on Windows:
 
 ```powershell
 cd path\to\frontend-design-skills
