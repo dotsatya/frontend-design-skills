@@ -40,10 +40,23 @@ chmod +x scripts/install.sh
 ### What the installer configures
 1. **Always-On Rule:** Copies `rules/frontend-design.md` to `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`).
 2. **Global Memory:** Safely merges `memory/GEMINI.md` into `~/.gemini/GEMINI.md` inside `<!-- frontend-design-skills:start/end -->` markers without overwriting your existing notes.
-3. **Custom Local Skills:** Installs `skills/frontend-design` and `skills/ui-registries-and-inspiration` into `~/.gemini/config/skills/` and `~/.agents/skills/`.
-4. **Upstream Frontend Skills (`npx skills add`):** Installs all skills listed in `manifests/skills.json` (UI/UX Pro Max, Impeccable, Emil Kowalski motion/polish skills, Framer Motion, GSAP, Three.js, Playwright `webapp-testing`, Convex components) and applies the 8-rule standards header to `ui-ux-pro-max` and `ui-styling`.
+3. **Custom Local Skills:** Installs `skills/frontend-design`, `skills/ui-registries-and-inspiration`, `skills/animated-web-extras` (Lenis, Swiper, LottieFiles), and `skills/design-and-prototyping` (Figma, Google Stitch) into `~/.gemini/config/skills/` and `~/.agents/skills/` (loaded **on demand** only when needed).
+4. **Upstream Frontend Skills (`npx skills add`):** Installs all skills listed in `manifests/skills.json` (UI/UX Pro Max, Impeccable, Emil Kowalski motion/polish skills, Framer Motion, GSAP, Lottie, Spline, Web3D, Three.js, Google Stitch, Playwright `webapp-testing`, Convex components) and applies the 8-rule standards header to `ui-ux-pro-max`, `ui-styling`, `threejs-fundamentals`, and `threejs-react-three-fiber`.
 5. **Frontend MCP Servers:** Merges `shadcn` and `motionsites` into `~/.gemini/antigravity/mcp_config.json` (preserving existing MCP servers and creating a `.bak` backup).
-6. **Plugins:** Prints the Marketplace plugin IDs from `manifests/plugins.json` (`superpowers`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `clerk`, `supabase`) so you can enable them in Antigravity's Plugins tab.
+6. **Plugins:** Prints the Marketplace plugin IDs from `manifests/plugins.json` (`superpowers`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `figma`, `stitch`, `clerk`, `supabase`) so you can enable them in Antigravity's Plugins tab.
+
+---
+
+## Included Libraries, Registries & Tools (Progressive Disclosure)
+
+Core layout & design rules load on every turn; specialized library skills load **only when you mention animated sites, 3D/Spline, or Figma/Stitch**:
+
+| Category | Tools / Sites | How Loaded |
+| --- | --- | --- |
+| **UI Components & Registries** | `ui.shadcn.com`, `reactbits.dev`, `ui.aceternity.com`, `motionsites.ai`, `21st.dev`, `lumette.ai` *(paid)* | `ui-registries-and-inspiration` + `shadcn` / `motionsites` MCP |
+| **Animated Page & Scroll** | `swiperjs.com`, `lottiefiles.com`, `lenis.dev` | Conditional on-demand (`animated-web-extras`, `lottie-animations`) |
+| **Animation & 3D Libraries** | `gsap.com`, `threejs.org`, `spline.design` | Conditional on-demand (`gsap-*`, `threejs-*`, `spline-interactive`, `web3d-integration-patterns`) |
+| **Design & Prototyping** | `figma.com`, `stitch.withgoogle.com` | Conditional on-demand (`design-and-prototyping`, `google-labs-code/stitch-skills`, Figma & Stitch plugins) |
 
 ---
 
@@ -84,8 +97,10 @@ frontend-design-skills/
 ├── memory/
 │   └── GEMINI.md                      # Global memory snippet
 ├── skills/
-│   ├── frontend-design/SKILL.md       # Dedicated 8-rule anti-generic skill
-│   └── ui-registries-and-inspiration/ # shadcn registries & animation galleries skill
+│   ├── frontend-design/               # Dedicated 8-rule web + 3D skill
+│   ├── ui-registries-and-inspiration/ # shadcn, React Bits, Aceternity, MotionSites, 21st.dev, Lumette
+│   ├── animated-web-extras/           # Conditional skill: Lenis, Swiper, LottieFiles
+│   └── design-and-prototyping/        # Conditional skill: Figma & Google Stitch
 ├── manifests/
 │   ├── skills.json                    # Upstream frontend skills installed via `npx skills add`
 │   ├── plugins.json                   # Recommended Antigravity Marketplace frontend plugins

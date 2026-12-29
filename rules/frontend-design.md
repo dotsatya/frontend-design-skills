@@ -71,14 +71,15 @@ Automatically ensure these dependencies and setups are configured without asking
    - Before scaffolding pages or animated UI sections, consult the `ui-registries-and-inspiration` skill and draw non-generic layout, component, and motion ideas from:
      - **MotionSites** (`https://motionsites.ai/` — and `motionsites` MCP when available)
      - **21st.dev** (`https://21st.dev/`)
+     - **Lumette AI** (`https://lumette.ai/` — paid 3D/animated website kits)
      - **Godly** (`https://godly.website/`)
      - **GSAP Showcase** (`https://gsap.com/showcase`)
 
 3. **Standard Quality Checks:**
    - Ensure responsive mobile/desktop layouts and verify zero TypeScript, ESLint, or Next.js build errors before finishing.
 
-## 4. Always-On Frontend & Website Skills
-Automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+## 4. Always-On & Conditional Frontend Skills
+Automatically consult core skills below, and load **conditional** skills on demand only when the task calls for animated websites, 3D/Spline scenes, or Figma/Stitch prototyping (`~/.gemini/config/skills/` and `~/.agents/skills/`):
 
 1. **UI/UX Design, Craft & Component Architecture:**
    - Read `frontend-design` and `ui-ux-pro-max` for the mandatory 8-principle design standards, design intelligence (product palettes, font pairings, UX guidelines, chart types, and stack-specific UI implementation), and `ui-styling` for accessible shadcn/ui + Tailwind CSS styling and dark mode.
@@ -86,16 +87,15 @@ Automatically consult and combine all relevant global skills installed on this m
    - Read `emil-design-eng` for interaction polish (press/hover states, popover origin, tooltip timing, clip-path techniques, drag details) and `apple-design` for fluid physical motion, translucent depth, and reduced-motion.
    - Use `pick-ui-library` when choosing React/UI libraries; use `prototype` when exploring multiple genuinely different UI directions behind a live picker; use `ask-sonner` for toast notifications; use `mobile-native` when optimizing web apps for mobile/touch/PWA; use `learn-taste` to persist user design corrections into rules or `DESIGN.md`.
 
-2. **Web Animation, Gestures & Motion Performance:**
-   - Prefer one animation library per project (`motion` / Framer Motion for React UI, state transitions, and micro-interactions; `gsap` for heavy scroll-scrubbed/pinned timelines like exploded product views) unless a specific component requires the other.
-   - Read `animate` when building web animations from scratch and `choreograph` when coordinating multi-element sequences, staggers, hero entrances, or view swaps.
-   - Read `motion-framer` when implementing React / Framer Motion animations (variants, hover/tap/drag gestures, layout animations, `AnimatePresence`, spring physics, and scroll-based effects).
-   - Combine the `gsap-*` skills (`gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`) whenever using GSAP (`useGSAP`, timelines, ScrollTrigger, Flip/Draggable/SplitText plugins, or GSAP performance tuning).
-   - Read `gestures` for drag, swipe, fling, bottom sheets, or pull-to-refresh interactions.
-   - Use `animation-performance` to keep animations on composite-only properties within frame budget, `animation-vocabulary` to name motion effects, and `find-animation-opportunities` / `improve-animations` / `review-animations` / `remove-animations` when auditing or refining existing motion.
+2. **Web Animation, Scroll, Carousels & Motion (Load on demand for animated websites):**
+   - Prefer one core animation engine per project (`motion` / Framer Motion for React UI, state transitions, and micro-interactions; `gsap` for heavy scroll-scrubbed/pinned timelines) unless a specific component requires the other.
+   - Read `animate`, `choreograph`, `motion-framer`, or `gsap-*` (`gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`) as appropriate; read `gestures` for drag/swipe/sheet interactions.
+   - When the user asks for an **animated website, smooth scrolling, touch sliders/carousels, or Lottie vector animations**, load `animated-web-extras` (**Lenis** `lenis`, **Swiper** `swiper/react`, **LottieFiles** `@lottiefiles/dotlottie-react`) and `lottie-animations`.
+   - Use `animation-performance`, `animation-vocabulary`, and `find-animation-opportunities` / `improve-animations` / `review-animations` / `remove-animations` when auditing or refining motion.
 
-3. **3D Web & Interactive Graphics (when 3D/WebGL/WebGPU is used):**
-   - Combine the `threejs-*` skills (`threejs-fundamentals`, `threejs-react-three-fiber`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`) for any 3D web scene, shader, or R3F component.
+3. **3D Web & Interactive Graphics (Load on demand when 3D/WebGL/Spline is requested):**
+   - For custom procedural Three.js / React Three Fiber scenes, combine the `threejs-*` skills (`threejs-fundamentals`, `threejs-react-three-fiber`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`) and `web3d-integration-patterns`.
+   - For visual/no-code 3D scenes built in **Spline**, load `spline-interactive` (`@splinetool/react-spline`).
 
 4. **Layout Stability, Edge-Case Hardening & QA:**
    - Use `fix-layout-shift` to eliminate CLS and loading/interaction jumps.
@@ -107,3 +107,6 @@ Automatically consult and combine all relevant global skills installed on this m
 
 6. **Engineering Workflow & Verification (Superpowers — `obra/superpowers`):**
    - Follow the `superpowers` plugin/skills workflow (`using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `dispatching-parallel-agents`, `writing-skills`) when planning features, debugging issues, implementing changes, and verifying work before completion.
+
+7. **Design & Prototyping (Load on demand when starting from Figma or Google Stitch):**
+   - Load `design-and-prototyping` alongside the **Figma** plugin or **Google Stitch** skills (`design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`) and **Stitch Design** plugin whenever translating Figma frames or Stitch generations into code.

@@ -1,14 +1,17 @@
 {
   "category": "frontend-development",
-  "description": "Frontend design, UI/UX, animation, WebGL/3D, QA, and full-stack skills referenced by rules/frontend-design.md",
+  "description": "Frontend design, UI/UX, animation, WebGL/3D, prototyping, QA, and full-stack skills referenced by rules/frontend-design.md",
   "localSkills": [
     "frontend-design",
-    "ui-registries-and-inspiration"
+    "ui-registries-and-inspiration",
+    "animated-web-extras",
+    "design-and-prototyping"
   ],
   "upstreamPackages": [
     {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "category": "UI/UX & Design Systems",
+      "loadMode": "core",
       "skills": [
         "ui-ux-pro-max",
         "ui-styling",
@@ -22,6 +25,7 @@
     {
       "source": "pbakaus/impeccable",
       "category": "Design Craft & Direction",
+      "loadMode": "core",
       "skills": [
         "impeccable"
       ]
@@ -29,6 +33,7 @@
     {
       "source": "emilkowalski/skills",
       "category": "UI Engineering, Motion & Polish",
+      "loadMode": "on-demand",
       "skills": [
         "emil-design-eng",
         "apple-design",
@@ -52,14 +57,19 @@
     },
     {
       "source": "freshtechbro/claudedesignskills",
-      "category": "Framer Motion",
+      "category": "Framer Motion, Lottie, Spline & Web3D (Animated / 3D On-Demand)",
+      "loadMode": "on-demand",
       "skills": [
-        "motion-framer"
+        "motion-framer",
+        "lottie-animations",
+        "spline-interactive",
+        "web3d-integration-patterns"
       ]
     },
     {
       "source": "greensock/gsap-skills",
-      "category": "GSAP & ScrollTrigger",
+      "category": "GSAP & ScrollTrigger (Animated On-Demand)",
+      "loadMode": "on-demand",
       "skills": [
         "gsap-core",
         "gsap-react",
@@ -73,7 +83,8 @@
     },
     {
       "source": "CloudAI-X/threejs-skills",
-      "category": "Three.js & WebGL",
+      "category": "Three.js & WebGL (3D On-Demand)",
+      "loadMode": "on-demand",
       "skills": [
         "threejs-fundamentals",
         "threejs-react-three-fiber",
@@ -91,8 +102,20 @@
       ]
     },
     {
+      "source": "google-labs-code/stitch-skills",
+      "category": "Google Stitch AI UI & Design Systems (Prototyping On-Demand)",
+      "loadMode": "on-demand",
+      "skills": [
+        "design-md",
+        "enhance-prompt",
+        "taste-design",
+        "stitch-loop"
+      ]
+    },
+    {
       "source": "anthropics/skills",
       "category": "Browser Testing",
+      "loadMode": "on-demand",
       "skills": [
         "webapp-testing"
       ]
@@ -100,12 +123,27 @@
     {
       "source": "convex/agent-skills",
       "category": "Full-Stack Components",
+      "loadMode": "on-demand",
       "skills": [
         "convex-create-component"
       ]
     }
   ],
   "defaultPackages": {
-    "icons": "pulsoicon-react"
+    "icons": "pulsoicon-react",
+    "animationAndScroll": [
+      "motion",
+      "gsap",
+      "lenis",
+      "swiper",
+      "@lottiefiles/dotlottie-react"
+    ],
+    "threeAnd3D": [
+      "three",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "@react-three/postprocessing",
+      "@splinetool/react-spline"
+    ]
   }
 }

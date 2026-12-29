@@ -27,4 +27,5 @@ Whenever building a 3D web scene or interactive WebGL experience (Three.js / Rea
 ## Persistent Frontend Stack & Skill Pointers
 - **Default Stack & Frontend Rule:** `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`)
 - **Primary Skills:** `frontend-design`, `ui-ux-pro-max`, `ui-registries-and-inspiration`, `ui-styling`, `impeccable`, `animate`, `choreograph`, `motion-framer`, `gsap-*`, `threejs-*`
+- **Conditional On-Demand Skills (Animated / 3D / Prototyping):** `animated-web-extras` (Lenis, Swiper, LottieFiles), `lottie-animations`, `spline-interactive`, `web3d-integration-patterns`, `design-and-prototyping` (Figma, Google Stitch + `design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`)
 - **Default Icons & Registries:** `pulsoicon-react` + shadcn registries (`@react-bits`, `@shadcn-space`, `@aceternity`, `@magicui`, `@motion-primitives`).

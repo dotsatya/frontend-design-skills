@@ -17,9 +17,9 @@ From the root of the cloned `frontend-design-skills` repository:
 
 This automatically:
 1. Installs `rules/frontend-design.md` to `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`).
-2. Installs local custom skills (`skills/frontend-design`, `skills/ui-registries-and-inspiration`) to `~/.gemini/config/skills/` and `~/.agents/skills/`.
+2. Installs local custom skills (`skills/frontend-design`, `skills/ui-registries-and-inspiration`, `skills/animated-web-extras`, `skills/design-and-prototyping`) to `~/.gemini/config/skills/` and `~/.agents/skills/`.
 3. Installs all upstream frontend skills listed in `manifests/skills.json` globally via `npx --yes skills add <source> --skill ... -g -y` and links them into `~/.gemini/config/skills/`.
-4. Applies the 8 mandatory design standards section to `ui-ux-pro-max` and `ui-styling`.
+4. Applies the 8 mandatory design standards section to `ui-ux-pro-max`, `ui-styling`, `threejs-fundamentals`, and `threejs-react-three-fiber`.
 5. Merges `memory/GEMINI.md` into `~/.gemini/GEMINI.md` cleanly using markers.
 6. Merges `manifests/mcp-servers.json` (`shadcn` and `motionsites`) into `~/.gemini/antigravity/mcp_config.json` without overwriting existing entries.
 
@@ -29,6 +29,8 @@ Read `manifests/plugins.json`. For each plugin not already installed/enabled in 
 - `antigravity-plugins-partners/plugin/superpowers`
 - `antigravity-plugins-official/plugin/modern-web-guidance-plugin`
 - `antigravity-plugins-official/plugin/chrome-devtools-plugin`
+- `antigravity-plugins-partners/plugin/figma`
+- `antigravity-plugins-official/plugin/stitch`
 - `antigravity-plugins-partners/plugin/clerk`
 - `antigravity-plugins-partners/plugin/supabase`
 

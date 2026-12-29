@@ -21,6 +21,18 @@
       "purpose": "Chrome DevTools & Puppeteer live inspection, debugging, and Lighthouse/perf audits"
     },
     {
+      "name": "figma",
+      "marketplaceId": "antigravity-plugins-partners/plugin/figma",
+      "repository": "https://www.figma.com/",
+      "purpose": "Turn Figma designs into production code, map components with Code Connect, and inspect/edit Figma files"
+    },
+    {
+      "name": "stitch",
+      "marketplaceId": "antigravity-plugins-official/plugin/stitch",
+      "repository": "https://stitch.withgoogle.com/",
+      "purpose": "Google Stitch live AI UI canvas exploration, visual iteration, and code generation"
+    },
+    {
       "name": "clerk",
       "marketplaceId": "antigravity-plugins-partners/plugin/clerk",
       "repository": "https://github.com/clerk/skills",

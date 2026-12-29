@@ -23,20 +23,22 @@ Always draw animated UI blocks, components, and scroll/layout direction from the
 
 | Registry | Website | GitHub Repo | Best For | Example CLI Command |
 | :--- | :--- | :--- | :--- | :--- |
+| `shadcn/ui` | https://ui.shadcn.com/ | https://github.com/shadcn-ui/ui | Accessible Radix UI primitives & base design system (`shadcn` MCP) | `npx shadcn@latest add button` |
 | `@react-bits` | https://reactbits.dev/ | https://github.com/DavidHDev/react-bits | Hero backgrounds, animated headlines, interactive cards, WebGL/shader effects | `npx shadcn@latest add @react-bits/<name>` |
 | `@shadcn-space` | https://shadcnspace.com/ | https://github.com/shadcnspace/shadcnspace | Ready-made shadcn blocks, hero/pricing/feature sections, dashboards | `npx shadcn@latest add @shadcn-space/hero-01` |
 | `@aceternity` | https://ui.aceternity.com/ | — | Dramatic scroll parallax, 3D cards, bento grids, spotlight & beam effects | `npx shadcn@latest add @aceternity/bento-grid` |
 | `@magicui` | https://magicui.design/ | https://github.com/magicuidesign/magicui | Landing page sections, marquees, animated beams, borders, micro-interactions | `npx shadcn@latest add @magicui/marquee` |
 | `@motion-primitives` | https://motion-primitives.com/ | https://github.com/ibelick/motion-primitives | Clean Framer Motion building blocks, text effects, morphing dialogs, scroll reveals | `npx shadcn@latest add @motion-primitives/text-effect` |
 
-## 2. Animation & Layout Inspiration Galleries
+## 2. Animation, 3D & Layout Inspiration Galleries
 
-Use these sites to study real-world scroll choreography, horizontal row scrolling, pacing, and non-generic layouts before designing or building pages:
+Use these sites to study real-world scroll choreography, 3D storytelling, pacing, and non-generic layouts before designing or building pages:
 
 | Site | URL | Best For |
 | :--- | :--- | :--- |
-| **MotionSites** | https://motionsites.ai/ | Full animated website sections, templates, and prompts (check `motionsites` MCP when available) |
-| **21st.dev** | https://21st.dev/ | Community gallery of animated React/Tailwind components and hero sections |
+| **MotionSites** | https://motionsites.ai/ | Full animated website sections, templates, and prompts (`motionsites` MCP) |
+| **21st.dev** | https://21st.dev/ | Animated React/Tailwind component & website collection (optional `@21st-dev/magic` MCP) |
+| **Lumette AI** *(paid)* | https://lumette.ai/ | Paid cinematic 3D website kits (Three.js/WebGL + scroll storytelling) and interactive UI blocks |
 | **Godly** | https://godly.website/ | Curated showcase of modern, heavily animated websites (fashion, creative portfolios, scroll storytelling) |
 | **GSAP Showcase** | https://gsap.com/showcase | Real-world ScrollTrigger sites, horizontal row reveals, pinned timelines, and e-commerce motion |
 

@@ -24,6 +24,14 @@ $copies = @(
   @{
     Src = Join-Path $geminiRoot "config\skills\ui-registries-and-inspiration\SKILL.md"
     Dst = Join-Path $repoRoot "skills\ui-registries-and-inspiration\SKILL.md"
+  },
+  @{
+    Src = Join-Path $geminiRoot "config\skills\animated-web-extras\SKILL.md"
+    Dst = Join-Path $repoRoot "skills\animated-web-extras\SKILL.md"
+  },
+  @{
+    Src = Join-Path $geminiRoot "config\skills\design-and-prototyping\SKILL.md"
+    Dst = Join-Path $repoRoot "skills\design-and-prototyping\SKILL.md"
   }
 )
 
