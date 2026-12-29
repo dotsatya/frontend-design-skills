@@ -57,11 +57,14 @@
     },
     {
       "source": "freshtechbro/claudedesignskills",
-      "category": "Framer Motion, Lottie, Spline & Web3D (Animated / 3D On-Demand)",
+      "category": "Framer Motion, Anime.js, React Spring, Lottie, Rive, Spline & Web3D (Animated / 3D On-Demand)",
       "loadMode": "on-demand",
       "skills": [
         "motion-framer",
+        "animejs",
+        "react-spring-physics",
         "lottie-animations",
+        "rive-interactive",
         "spline-interactive",
         "web3d-integration-patterns"
       ]
@@ -156,7 +159,11 @@
       "gsap",
       "lenis",
       "swiper",
-      "@lottiefiles/dotlottie-react"
+      "animejs",
+      "@react-spring/web",
+      "@formkit/auto-animate",
+      "@lottiefiles/dotlottie-react",
+      "@rive-app/react-canvas"
     ],
     "threeAnd3D": [
       "three",

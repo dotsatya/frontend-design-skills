@@ -1,6 +1,6 @@
 ---
 name: animated-web-extras
-description: Use when building animated websites that need touch slider carousels (Swiper), lightweight JSON animations (LottieFiles / dotLottie), or smooth scrolling (Lenis synced with GSAP ScrollTrigger or Framer Motion).
+description: Use when building animated websites that need touch slider carousels (Swiper), lightweight JSON/state-machine animations (LottieFiles / Rive), smooth scrolling (Lenis), or zero-config list transitions (AutoAnimate).
 ---
 
 # Animated Web Libraries (Lenis, Swiper & LottieFiles)
@@ -47,3 +47,17 @@ Load this skill **only** when the user asks for an animated website, smooth scro
   - Lazy-load below-the-fold Lottie players (`dynamic(..., { ssr: false })`) inside fixed-aspect containers (`aspect-square` / explicit dimensions) so `CLS = 0`.
   - Respect `prefers-reduced-motion`: set `autoplay={!prefersReduced}` and freeze on a representative frame rather than looping continuously.
   - Never use Lottie as a replacement for an interactive 3D/WebGL hero centerpiece when WebGL is appropriate.
+
+## 4. AutoAnimate Zero-Config List & Layout Transitions (`@formkit/auto-animate`)
+
+- **Website:** https://auto-animate.formkit.com/
+- **Install:** `npm install @formkit/auto-animate`
+- **Best For:** Instant, zero-config smooth add/remove/reorder animations on filterable lists, accordions, tag chips, and table rows where a full Motion `AnimatePresence` / GSAP Flip setup is unnecessary.
+- **React Usage:**
+  ```tsx
+  import { useAutoAnimate } from "@formkit/auto-animate/react";
+
+  const [parent] = useAutoAnimate();
+  return <ul ref={parent}>{items.map((item) => <li key={item.id}>{item.label}</li>)}</ul>;
+  ```
+- Respects `prefers-reduced-motion: reduce` automatically out of the box.

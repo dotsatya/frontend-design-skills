@@ -55,7 +55,7 @@ Core layout & design rules load on every turn; specialized library skills load *
 | --- | --- | --- |
 | **UI Components & Registries** | `ui.shadcn.com`, `reactbits.dev`, `ui.aceternity.com`, `motionsites.ai`, `21st.dev`, `lumette.ai` *(paid)*, `magicui.design`, `shadcnspace.com`, `motion-primitives.com` | `ui-registries-and-inspiration` + `shadcn` / `motionsites` MCP (+ optional MCPs in `manifests/mcp-servers.optional.json`) |
 | **React, Next.js & UI Craft** | `ui-ux-pro-max`, `impeccable`, `emilkowalski/skills`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-composition-patterns`, `web-design-guidelines`, `anthropic-frontend-design`, `convex-create-component` | Core + on-demand skills in `manifests/skills.json` |
-| **Animated Page & Scroll** | `swiperjs.com`, `lottiefiles.com`, `lenis.dev` | Conditional on-demand (`animated-web-extras`, `lottie-animations`) |
+| **Animated Page & Scroll** | `swiperjs.com`, `lottiefiles.com`, `rive.app`, `lenis.dev`, `animejs.com`, `react-spring.dev`, `auto-animate.formkit.com` | Conditional on-demand (`animated-web-extras`, `lottie-animations`, `rive-interactive`, `animejs`, `react-spring-physics`) |
 | **Animation & 3D Libraries** | `gsap.com`, `threejs.org` / R3F, `spline.design` | Conditional on-demand (`gsap-*`, `threejs-*`, `spline-interactive`, `web3d-integration-patterns`) |
 | **Design & Prototyping** | `figma.com`, `stitch.withgoogle.com` | Conditional on-demand (`design-and-prototyping`, `google-labs-code/stitch-skills`, Figma & Stitch plugins) |
 | **Engineering Workflow** | `obra/superpowers` (`antigravity-plugins-partners/plugin/superpowers`) | Antigravity plugin (`manifests/plugins.json`) |
