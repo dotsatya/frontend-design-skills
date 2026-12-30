@@ -143,6 +143,18 @@ Require API keys or optional setup — copy desired entries into `~/.gemini/anti
 6. **Google Stitch MCP (`stitch`)**
    - **Use:** Connect to Stitch projects (`STITCH_API_KEY` via `X-Goog-Api-Key`)
    - **Website:** https://stitch.withgoogle.com/
+7. **Playwright MCP (`playwright`)** — *Auto-Configured* (`npx -y @playwright/mcp@latest`)
+   - **Use:** Full browser automation, clicks, forms, and live E2E testing
+8. **Chrome DevTools MCP (`chrome-devtools`)** — *Auto-Configured* (`npx -y chrome-devtools-mcp@latest`)
+   - **Use:** Inspect and interact with open Chrome tabs, console, network, and performance
+9. **Perplexity MCP (`perplexity`)** — *Optional (`PERPLEXITY_API_KEY`)*
+   - **Use:** Real-time internet search and deep research without tab switching
+10. **Firecrawl MCP (`firecrawl`)** — *Optional (`FIRECRAWL_API_KEY`)*
+    - **Use:** Pull clean Markdown/structured data from any URL instantly
+11. **Higgsfield MCP (`higgsfield`)** — *Optional (OAuth: `https://mcp.higgsfield.ai/mcp`)*
+    - **Use:** 30+ AI image and video generation models connected at once
+
+> **Automatic MCP Routing:** You never need to name an MCP server. Saying *"analyze/take content/data from this website [url]"* automatically triggers **Firecrawl MCP**; *"search/research in real time"* triggers **Perplexity MCP**; *"test/automate in browser"* triggers **Playwright MCP**; *"inspect open Chrome"* triggers **Chrome DevTools MCP**; and *"generate AI image/video"* triggers **Higgsfield MCP**.
 
 ---
 

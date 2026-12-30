@@ -68,6 +68,17 @@ When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*,
 | **"3D", "immersive", "futuristic", "product showcase"** | All 8 Mandatory 3D/WebGL Standards (procedural geometry, PBR, instancing, procedural textures, soft shadows, DoF, scroll camera, emissive) + `Velocity tilt` + `Carousel depth` |
 | **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
 
+### Automatic Intent → MCP & Tool Routing (Zero Jargon Required)
+Never ask the user to name an MCP server, tool, or skill. Automatically pick the right MCP/tool/skill for each part of their request:
+
+| Natural User Request | Auto-Selected MCP / Tool |
+| :--- | :--- |
+| *"Analyze all the data from this website: [link]"*, *"Take content/data from this website [link/name]"*, *"Pull/scrape this URL"* | **Firecrawl MCP (`firecrawl`)** — extracts clean Markdown/structured page content |
+| *"Search the latest docs/trends/info on..."*, *"Research X in real time"* | **Perplexity MCP (`perplexity`)** — real-time web search & deep research |
+| *"Test this flow in a browser"*, *"Click/fill forms/automate this page"* | **Playwright MCP (`playwright`)** (or `webapp-testing` / browser subagent) |
+| *"Inspect what's open in my Chrome"*, *"Debug performance/network/console in Chrome"* | **Chrome DevTools MCP (`chrome-devtools`)** |
+| *"Generate custom hero/product images or AI video"* | **Higgsfield MCP (`higgsfield`)** (or `image-generator` / `gemini-api` where appropriate) |
+
 ## 2. Mandatory 3D / WebGL Rendering Standards (Three.js / R3F Default)
 Whenever building any 3D web scene or interactive WebGL experience (Three.js / React Three Fiber), **never output flat, boxy, low-poly placeholders**. Apply all **8 technical techniques** below by default unless the user explicitly overrides one for a specific project:
 
