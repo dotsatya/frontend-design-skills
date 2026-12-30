@@ -102,11 +102,14 @@ These load automatically on **every prompt** so normal requests (e.g. *"make a l
 11. **Convex Create Component (`convex-create-component`)** — *Auto-Installed (On-Demand)*
     - **Use:** Reusable Convex backend components with isolated tables and APIs
     - **GitHub:** https://github.com/get-convex/agent-skills
-12. **Design Taste Frontend (`design-taste-frontend`)** — *Optional (Manual Opt-In)*
+12. **Reanimate (`reanimate`)** — *Auto-Installed (On-Demand)*
+    - **Use:** Reverse-engineer and clone web animations, interactions, videos, GIFs, Lottie files, and WebGL/3D scenes frame by frame with Playwright & Bun verification
+    - **GitHub:** https://github.com/NiazMorshed2007/reanimate
+13. **Design Taste Frontend (`design-taste-frontend`)** — *Optional (Manual Opt-In)*
     - **Use:** Higher-taste frontend art direction and visual polish
     - **GitHub:** https://github.com/Leonxlnx/taste-skill
     - **Install manually:** `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -g` *(kept opt-in because `skills.sh` flags `scripts/look.mjs` / `library/sites.json` in its security audit)*
-13. **Frontend Design Skills & MCP Servers (Reference Doc)**
+14. **Frontend Design Skills & MCP Servers (Reference Doc)**
     - **Link:** https://docs.google.com/document/d/1_AEG8T3mCzrdQvXD6UDcN8zPZPiMMaIkAeOZwQWegDY/mobilebasic
 
 ---

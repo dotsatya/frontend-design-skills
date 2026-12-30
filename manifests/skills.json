@@ -150,6 +150,14 @@
       "skills": [
         "convex-create-component"
       ]
+    },
+    {
+      "source": "NiazMorshed2007/reanimate",
+      "category": "Animation Reverse-Engineering & Verification (Animated / WebGL On-Demand)",
+      "loadMode": "on-demand",
+      "skills": [
+        "reanimate"
+      ]
     }
   ],
   "defaultPackages": {

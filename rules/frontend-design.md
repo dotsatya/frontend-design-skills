@@ -93,6 +93,7 @@ Automatically consult core skills below, and load **conditional** skills on dema
    - Read `animate`, `choreograph`, `motion-framer`, or `gsap-*` (`gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`) as appropriate; read `gestures` for drag/swipe/sheet interactions.
    - When the user asks for an **animated website, smooth scrolling, touch sliders/carousels, or Lottie vector animations**, load `animated-web-extras` (**Lenis** `lenis`, **Swiper** `swiper/react`, **LottieFiles** `@lottiefiles/dotlottie-react`) and `lottie-animations`.
    - Use `animation-performance`, `animation-vocabulary`, and `find-animation-opportunities` / `improve-animations` / `review-animations` / `remove-animations` when auditing or refining motion.
+   - Use `reanimate` when cloning, replicating, or reverse-engineering an animation, hero, widget, interaction, or WebGL/3D scene frame by frame from a live URL, video, GIF, or Lottie file.
 
 3. **3D Web & Interactive Graphics (Load on demand when 3D/WebGL/Spline is requested):**
    - For custom procedural Three.js / React Three Fiber scenes, combine the `threejs-*` skills (`threejs-fundamentals`, `threejs-react-three-fiber`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`) and `web3d-integration-patterns`.
@@ -111,3 +112,6 @@ Automatically consult core skills below, and load **conditional** skills on dema
 
 7. **Design & Prototyping (Load on demand when starting from Figma or Google Stitch):**
    - Load `design-and-prototyping` alongside the **Figma** plugin or **Google Stitch** skills (`design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`) and **Stitch Design** plugin whenever translating Figma frames or Stitch generations into code.
+
+## 5. GitHub Backup Repository
+- **Frontend Design Skills Repo:** `https://github.com/dotsatya/frontend-design-skills`
