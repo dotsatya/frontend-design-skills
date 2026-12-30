@@ -320,15 +320,31 @@ Enforced in `rules/frontend-design.md` and `memory/GEMINI.md` so the AI replaces
 | 9 | **Carousel depth** | 3D perspective, scale, and blur depth falloff across off-center carousel slides |
 | 10 | **Delete collapse** | Smooth height, opacity, and margin collapse so remaining list items glide into place |
 
-> **Natural Prompt Auto-Mapping:** You don't need to memorize these technical names. Everyday prompt words like *"professional"*, *"luxury"*, *"modern"*, *"sleek"*, *"interactive"*, or *"clone this"* automatically trigger the matching layout rules, micro-interactions, transitions, or `/reanimate` workflow for each section.
+> **Natural Prompt Auto-Mapping:** You don't need to memorize these technical names. Everyday prompt words like *"professional"*, *"luxury"*, *"modern"*, *"sleek"*, *"interactive"*, *"app"*, or *"clone this"* automatically trigger the matching layout rules, micro-interactions, transitions, or `/reanimate` workflow for each section.
+
+---
+
+## 11C. 5 App Development & Floating Glass UI Standards
+
+Used automatically whenever building **web apps, dashboards, SaaS workspaces, or mobile/desktop UIs**:
+
+1. **Visual hierarchy:** Clear focal weight, primary-vs-secondary contrast, and unambiguous action priority in every view.
+2. **8-point grid system:** Strict `8pt` spacing rhythm (`4px/8px` micro-steps, `8px, 16px, 24px, 32px, 48px, 64px`) across all padding, gaps, margins, and cards.
+3. **Limited 4-size font scale:** Restricts app typography strictly to **4 font sizes** (View Title, Card Heading, Body/Control, Caption/Meta) for clean visual scanning.
+4. **Layered floating glass effect:** Applies layered translucent glass (`backdrop-filter: blur(...)`, `1px` specular border, soft multi-layer elevation shadows) so every card and UI detail floats over the background.
+5. **Ambient background light:** Adds subtle, diffused ambient light glows behind the app background so floating glass layers catch depth and feel premium.
 
 ---
 
 ## Keywords
 
-When you write normal, everyday words in your prompt, the agent automatically understands your intent and fetches the matching standards, micro-interactions, and transitions below for each part of your UI.
+When you write normal, everyday words in your prompt, the agent automatically understands your intent and fetches the matching standards, micro-interactions, and transitions below—separated by category (**Website & 3D** vs. **App Development**).
 
-### When You Say: *"Make it professional / clean / enterprise / B2B / SaaS"*
+---
+
+### Category 1: Website, Landing Page & 3D Keywords
+
+#### When You Say: *"Make it professional / clean / enterprise / B2B"*
 | Keyword | Description |
 | :--- | :--- |
 | **Visual hierarchy** | Prioritizes one dominant `<h1>` headline and one primary CTA per hero with zero competing buttons. |
@@ -342,7 +358,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 | **Checkmark draw** | Animates an SVG `stroke-dashoffset` checkmark stroke with a subtle completion pop. |
 | **Toast stack** | Stacks notifications with depth scaling, offset peek, and spring collapse/dismiss. |
 
-### When You Say: *"Make it more premium / luxury / editorial / high-end"*
+#### When You Say: *"Make it more premium / luxury / editorial / high-end"*
 | Keyword | Description |
 | :--- | :--- |
 | **Visual hierarchy** | Pairs generous negative space with a single dominant headline and one primary CTA. |
@@ -354,7 +370,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 | **Carousel depth** | Applies 3D perspective, scale, and blur depth falloff across off-center carousel slides. |
 | **Dark mode wipe** | Expands a circular/diagonal View Transition (`clip-path`) theme wipe from the toggle origin. |
 
-### When You Say: *"Make it modern / sleek / interactive / alive"*
+#### When You Say: *"Make it modern / sleek / interactive / alive"*
 | Keyword | Description |
 | :--- | :--- |
 | **Micro-interactions** | Gives every button, card, and link tactile hover/active feedback with `prefers-reduced-motion` support. |
@@ -369,7 +385,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 | **Hold to confirm** | Fills a radial/linear ring on press-and-hold, committing critical actions only on completion. |
 | **Delete collapse** | Smoothly collapses height, opacity, and margin when removing items so siblings glide into place. |
 
-### When You Say: *"Make it 3D / immersive / futuristic / product showcase"*
+#### When You Say: *"Make it 3D / immersive / futuristic / product showcase"*
 | Keyword | Description |
 | :--- | :--- |
 | **Procedural Geometry** | Sculpts curved, detailed meshes mathematically (`ExtrudeGeometry`, `LatheGeometry`, `TubeGeometry`) instead of raw boxes. |
@@ -381,15 +397,37 @@ When you write normal, everyday words in your prompt, the agent automatically un
 | **Scroll Animation** | Choreographs 3D camera paths and object reveals smoothly tied to scroll progress. |
 | **Emissive Materials** | Uses emissive materials (with subtle bloom when appropriate) for lamps, screens, and glowing accents. |
 
-### When You Say: *"Clone this / copy this / same animation as / match this"*
+#### When You Say: *"Clone this / copy this / same animation as / match this"*
 | Keyword | Description |
 | :--- | :--- |
 | **`/reanimate`** | Records the reference site/video/GIF/Lottie, rebuilds the motion in your stack, and verifies frame-by-frame until timing and easing match. |
 
-### When You Say: *"Make a launch video from this project's code"* or *"`/brag`"*
+#### When You Say: *"Make a launch video from this project's code"* or *"`/brag`"*
 | Keyword | Description |
 | :--- | :--- |
 | **`/brag`** | **On-Demand Only:** Reads the current project's codebase directly and renders a short, shareable launch video via HyperFrames. |
+
+---
+
+### Category 2: App Development & Floating Glass UI Keywords
+
+#### When You Say: *"Build an app / dashboard / SaaS UI / mobile app / floating UI"*
+| Keyword | Description |
+| :--- | :--- |
+| **Visual hierarchy** | Establishes clear focal weight, primary-vs-secondary contrast, and unambiguous action priority in every view. |
+| **8-point grid system** | Enforces an `8pt` spacing rhythm (`8px, 16px, 24px, 32px, 48px, 64px`) across all padding, gaps, margins, and cards. |
+| **Limited 4-size font scale** | Restricts app typography to at most **4 font sizes** (Title, Card Heading, Body, Caption) for clean visual scanning. |
+| **Layered floating glass effect** | Styles cards and UI details with translucent glass (`backdrop-filter: blur`), `1px` specular borders, and soft shadows so every element floats over the background. |
+| **Ambient background light** | Adds subtle diffused radial ambient light glows behind the app canvas so floating glass layers catch depth and feel premium. |
+| **Search expand** | Smoothly expands a compact search pill/icon into a full input bar inside app headers. |
+| **Skeleton handoff** | Crossfades loading placeholders cleanly into live app data without layout jump. |
+| **Tab pill glide** | Slides a shared active pill smoothly across app view tabs and segmented controls. |
+| **Toggle squash** | Adds a tactile spring squash-and-stretch detent to app settings switches. |
+| **Origin-aware menu** | Opens context menus and popovers directly from their clicked trigger anchor. |
+| **Button to progress** | Morphs form/save buttons into inline progress indicators and completion states. |
+| **Toast stack** | Stacks in-app notifications with depth scaling and spring dismiss. |
+| **Swipe actions** | Reveals mobile/list row actions via gesture swipe with threshold snap. |
+| **Delete collapse** | Smoothly collapses removed rows so remaining items glide into place without jumping. |
 
 ---
 

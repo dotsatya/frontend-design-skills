@@ -24,6 +24,15 @@ Whenever building a 3D web scene or interactive WebGL experience (Three.js / Rea
 7. **Scroll Animation:** Choreograph camera paths and 3D object reveals/assemblies tied smoothly to scroll progress.
 8. **Emissive Materials:** Use emissive properties (paired with subtle bloom when appropriate) for lamps, headlights, screens, and glowing accents.
 
+## Mandatory App Development & Floating Glass UI Standards (Always Active for Apps)
+Whenever building any web app, dashboard, SaaS workspace, or mobile/desktop UI, apply these **5 principles** by default:
+
+1. **Visual Hierarchy:** Clear focal weight, primary-vs-secondary contrast, and unambiguous action priority in every view.
+2. **8-Point Grid System:** Enforce an 8pt spacing scale (`8px, 16px, 24px, 32px, 48px, 64px`) for consistent padding, gaps, and margins.
+3. **Limited 4-Size Font Scale:** Restrict app typography to at most **4 font sizes** (View Title, Card Heading, Body/Control, Caption/Meta) for clean visualization.
+4. **Layered Floating Glass Effect:** Use layered translucent glass (`backdrop-filter: blur(...)`, `1px` specular border, soft elevation shadows) so cards and UI details float cleanly over the background.
+5. **Ambient Background Light:** Add subtle diffused radial ambient light behind the app background so floating glass layers feel premium and dimensional.
+
 ## Persistent Frontend Stack & Skill Pointers
 - **Default Stack & Frontend Rule:** `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`)
 - **Primary Skills:** `frontend-design`, `ui-ux-pro-max`, `ui-registries-and-inspiration`, `ui-styling`, `impeccable`, `animate`, `choreograph`, `motion-framer`, `gsap-*`, `threejs-*`

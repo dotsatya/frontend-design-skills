@@ -30,6 +30,15 @@ Before delivering any website or landing page, verify:
 - [ ] Meaningful transitions are bound to scroll progress (`ScrollTrigger` or `useScroll`/`useTransform`).
 - [ ] Every button, card, and link has tactile hover + active feedback.
 
+## 1B. Mandatory App Development & Floating Glass UI Standards (Web, SaaS, Mobile & Desktop Apps)
+Whenever building any **application UI** (dashboard, SaaS app, mobile/desktop web app, or workspace), apply these **5 principles** by default:
+
+1. **Visual Hierarchy:** Establish clear focal weight, high-contrast primary actions, and quiet secondary metadata in every view.
+2. **8-Point Grid System:** Enforce an **8-point spacing scale** (`4px/8px` micro-steps, `8px, 16px, 24px, 32px, 48px, 64px` rhythm) for all padding, gaps, margins, and card spacing.
+3. **Limited 4-Size Font Scale:** Restrict app UI typography to **at most 4 font sizes** (e.g., **View Title**, **Card/Section Heading**, **Body/Control**, **Caption/Meta**) for effortless visual scanning.
+4. **Layered Floating Glass Effect:** Style cards, panels, and floating UI elements with **layered glassmorphism** (`backdrop-filter: blur(...)`, translucent surface fill, crisp `1px` specular inner highlight border, and soft multi-layered elevation shadows) so every card and detail visibly floats above the background.
+5. **Ambient Background Light:** Place subtle, diffused **ambient light glows / radial gradients** behind the app background so floating glass cards catch depth and feel premium without distracting from foreground content.
+
 ### High-Craft Micro-Interactions & Transitions Catalog (Apply Whenever Relevant UI Patterns Appear)
 When building interactive UI, dashboards, forms, media, or product sections, use these **10 High-Craft Micro-Interactions** and **10 High-Craft Transitions** instead of flat static swaps:
 
@@ -66,6 +75,7 @@ When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*,
 | **"luxury", "premium", "editorial", "high-end"** | Generous negative space, dominant `<h1>` + 1 primary CTA, `Staggered reveal`, `Scroll-linked motion`, `Magnetic button`, `Velocity tilt`, `Carousel depth`, `Dark mode wipe`, subtle WebGL/PBR hero |
 | **"modern", "sleek", "interactive", "alive"** | `Search expand`, `Toggle squash`, `Text decode` (hero/tech labels), `Number odometer` (metrics/pricing), `Avatar fan-out`, `Liquid heart`, `Drag lift`, `Delete collapse` |
 | **"3D", "immersive", "futuristic", "product showcase"** | All 8 Mandatory 3D/WebGL Standards (procedural geometry, PBR, instancing, procedural textures, soft shadows, DoF, scroll camera, emissive) + `Velocity tilt` + `Carousel depth` |
+| **"app", "dashboard", "SaaS UI", "mobile app", "floating UI"** | All 5 App Development Standards (`Visual hierarchy`, `8-point grid system`, `4-size font scale`, `Layered floating glass effect`, `Ambient background light`) + `Search expand`, `Skeleton handoff`, `Tab pill glide`, `Toggle squash`, `Origin-aware menu`, `Button to progress`, `Toast stack`, `Swipe actions`, `Delete collapse` |
 | **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
 
 ### Automatic Intent → MCP & Tool Routing (Zero Jargon Required)
