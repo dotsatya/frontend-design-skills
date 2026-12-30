@@ -289,6 +289,8 @@ Enforced in `rules/frontend-design.md` and `memory/GEMINI.md` so the AI replaces
 | 9 | **Carousel depth** | 3D perspective, scale, and blur depth falloff across off-center carousel slides |
 | 10 | **Delete collapse** | Smooth height, opacity, and margin collapse so remaining list items glide into place |
 
+> **Natural Prompt Auto-Mapping:** You don't need to memorize these technical names. Everyday prompt words like *"professional"*, *"luxury"*, *"modern"*, *"sleek"*, *"interactive"*, or *"clone this"* automatically trigger the matching layout rules, micro-interactions, transitions, or `/reanimate` workflow for each section.
+
 ---
 
 ## 12. Repository Layout & Maintainer Workflow

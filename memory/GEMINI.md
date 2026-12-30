@@ -31,4 +31,5 @@ Whenever building a 3D web scene or interactive WebGL experience (Three.js / Rea
 - **High-Craft Micro-Interactions & Transitions (Apply When Relevant):**
   - *Micro-Interactions:* `Search expand`, `Skeleton handoff`, `Tab pill glide`, `Toggle squash`, `Origin-aware menu`, `Magnetic button`, `Button to progress`, `Velocity tilt`, `Hold to confirm`, `Liquid heart`
   - *Transitions:* `Dark mode wipe`, `Number odometer`, `Text decode`, `Drag lift`, `Avatar fan-out`, `Toast stack`, `Swipe actions`, `Checkmark draw`, `Carousel depth`, `Delete collapse`
+- **Natural Prompt Auto-Mapping:** Everyday words (*"professional"*, *"luxury"*, *"modern"*, *"interactive"*, *"SaaS"*, *"cinematic"*, *"clone"*) automatically select the matching standards, micro-interactions, transitions, or `/reanimate` workflow per component/scene context.
 - **Default Icons & Registries:** `pulsoicon-react` + shadcn registries (`@react-bits`, `@shadcn-space`, `@aceternity`, `@magicui`, `@motion-primitives`).

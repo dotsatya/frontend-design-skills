@@ -57,6 +57,17 @@ When building interactive UI, dashboards, forms, media, or product sections, use
 9. **Carousel depth** — 3D perspective, scale, and blur depth falloff across off-center carousel slides.
 10. **Delete collapse** — Smooth height, opacity, and margin collapse when removing items so siblings glide into place without jumping.
 
+### Natural Prompt → Craft Auto-Mapping (Never Require Technical Jargon)
+When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*, *"premium"*, *"modern"*, *"sleek"*, *"interactive"*, *"clean"*, *"dashboard"*, *"SaaS"*), **automatically infer and apply the matching standards, micro-interactions, and transitions per component context** without asking them to name technical patterns:
+
+| Everyday Prompt Keywords | Auto-Applied Craft & Context Mapping |
+| :--- | :--- |
+| **"professional", "clean", "enterprise", "B2B"** | Strict 12-column grid, 3-tier type scale, 1 quiet accent color, `Skeleton handoff`, `Tab pill glide`, `Origin-aware menu`, `Button to progress`, `Checkmark draw`, `Toast stack` |
+| **"luxury", "premium", "editorial", "high-end"** | Generous negative space, dominant `<h1>` + 1 primary CTA, `Staggered reveal`, `Scroll-linked motion`, `Magnetic button`, `Velocity tilt`, `Carousel depth`, `Dark mode wipe`, subtle WebGL/PBR hero |
+| **"modern", "sleek", "interactive", "alive"** | `Search expand`, `Toggle squash`, `Text decode` (hero/tech labels), `Number odometer` (metrics/pricing), `Avatar fan-out`, `Liquid heart`, `Drag lift`, `Delete collapse` |
+| **"3D", "immersive", "futuristic", "product showcase"** | All 8 Mandatory 3D/WebGL Standards (procedural geometry, PBR, instancing, procedural textures, soft shadows, DoF, scroll camera, emissive) + `Velocity tilt` + `Carousel depth` |
+| **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
+
 ## 2. Mandatory 3D / WebGL Rendering Standards (Three.js / R3F Default)
 Whenever building any 3D web scene or interactive WebGL experience (Three.js / React Three Fiber), **never output flat, boxy, low-poly placeholders**. Apply all **8 technical techniques** below by default unless the user explicitly overrides one for a specific project:
 
