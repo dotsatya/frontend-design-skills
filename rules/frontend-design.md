@@ -76,6 +76,7 @@ When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*,
 | **"modern", "sleek", "interactive", "alive"** | `Search expand`, `Toggle squash`, `Text decode` (hero/tech labels), `Number odometer` (metrics/pricing), `Avatar fan-out`, `Liquid heart`, `Drag lift`, `Delete collapse` |
 | **"3D", "immersive", "futuristic", "product showcase"** | All 8 Mandatory 3D/WebGL Standards (procedural geometry, PBR, instancing, procedural textures, soft shadows, DoF, scroll camera, emissive) + `Velocity tilt` + `Carousel depth` |
 | **"app", "dashboard", "SaaS UI", "mobile app", "floating UI"** | All 5 App Development Standards (`Visual hierarchy`, `8-point grid system`, `4-size font scale`, `Layered floating glass effect`, `Ambient background light`) + `Search expand`, `Skeleton handoff`, `Tab pill glide`, `Toggle squash`, `Origin-aware menu`, `Button to progress`, `Toast stack`, `Swipe actions`, `Delete collapse` |
+| **"production-ready", "handle edge cases", "resilient", "reliable", "offline/error handling"** | All **10 Edge-Case Resilience Guards** (`Network switch`, `Slow internet`, `Restricted Wi-Fi`, `API delays`, `Provider outages`, `Duplicate payments`, `Expired sessions`, `Missing images`, `Server errors`, `Deleted posts`) + `break-ui` + `fix-layout-shift` |
 | **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
 
 ### Automatic Intent → MCP & Tool Routing (Zero Jargon Required)
@@ -163,6 +164,7 @@ Automatically consult core skills below, and load **conditional** skills on dema
 4. **Layout Stability, Edge-Case Hardening & QA:**
    - Use `fix-layout-shift` to eliminate CLS and loading/interaction jumps.
    - Use `break-ui` to stress-test components against worst-case data (long strings, missing fields, extreme numbers, non-Latin text, emoji).
+   - Harden apps and flows against all **10 Real-World Edge Cases**: (1) `Network switch` (offline/online reconnect without losing unsaved state), (2) `Slow internet` (progressive loading & skeletons), (3) `Restricted Wi-Fi` (graceful fallback when external CDNs/sockets are blocked), (4) `API delays` (non-blocking pending states & `AbortController` race guards), (5) `Provider outages` (circuit-breaker fallback UI & backoff retry), (6) `Duplicate payments` (idempotency keys & submit-lock), (7) `Expired sessions` (silent refresh or state-preserving re-auth), (8) `Missing images` (`onError` fallback + aspect-ratio reservation), (9) `Server errors` (`5xx` error boundaries + recovery CTA), (10) `Deleted posts` (`404`/tombstone state & optimistic rollback).
    - Use `webapp-testing` (Playwright) to verify live UI behavior, capture screenshots, and inspect console logs.
 
 5. **Auth & Database / Backend (when building full-stack web apps):**

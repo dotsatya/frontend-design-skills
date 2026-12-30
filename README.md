@@ -431,6 +431,25 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
+### Category 3: Edgecase (`edgecase` — Resilience, Network & Failure Handling Keywords)
+
+#### When You Say: *"Make it production-ready / resilient / reliable / handle edge cases / fix errors"*
+| Keyword | Description |
+| :--- | :--- |
+| **Network switch** | Handles online/offline transitions (Wi-Fi ↔ cellular) and reconnects cleanly without losing unsaved UI state. |
+| **Slow internet** | Keeps the UI responsive with progressive loading, `Skeleton handoff`, optimistic updates, and timeout handling. |
+| **Restricted Wi-Fi** | Falls back gracefully when captive portals or firewalls block external CDNs, fonts, or WebSockets. |
+| **API delays** | Prevents race conditions and frozen screens using non-blocking pending states, debouncing, and `AbortController`. |
+| **Provider outages** | Protects flows with circuit-breaker fallbacks, exponential-backoff retries, and clear status banners. |
+| **Duplicate payments** | Prevents double charges via idempotency keys, instant submit locking (`Button to progress`), and pending reconciliation. |
+| **Expired sessions** | Refreshes tokens silently or prompts re-authentication while preserving current route and unsaved form data. |
+| **Missing images** | Uses `onError` fallback placeholders/initials and reserves aspect-ratio boxes to avoid broken icons or layout shift. |
+| **Server errors** | Catches `5xx` failures in scoped error boundaries with human-readable recovery actions instead of blank crashes. |
+| **Deleted posts** | Handles `404` or stale references with clean tombstone states, redirects, or optimistic-delete rollbacks. |
+| **`break-ui` & `fix-layout-shift`** | Stress-tests components with worst-case data (long strings, missing fields, non-Latin text) and eliminates CLS jumps. |
+
+---
+
 ## 12. Repository Layout & Maintainer Workflow
 
 ```text
