@@ -27,7 +27,7 @@ Whenever building a 3D web scene or interactive WebGL experience (Three.js / Rea
 ## Persistent Frontend Stack & Skill Pointers
 - **Default Stack & Frontend Rule:** `~/.gemini/config/rules/frontend-design.md` (`trigger: always_on`)
 - **Primary Skills:** `frontend-design`, `ui-ux-pro-max`, `ui-registries-and-inspiration`, `ui-styling`, `impeccable`, `animate`, `choreograph`, `motion-framer`, `gsap-*`, `threejs-*`
-- **Conditional On-Demand Skills (Animated / 3D / Prototyping):** `animated-web-extras` (Lenis, Swiper, LottieFiles), `lottie-animations`, `spline-interactive`, `web3d-integration-patterns`, `reanimate`, `design-and-prototyping` (Figma, Google Stitch + `design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`)
+- **Conditional On-Demand Skills (Animated / 3D / Prototyping):** `animated-web-extras` (Lenis, Swiper, LottieFiles), `lottie-animations`, `spline-interactive`, `web3d-integration-patterns`, `reanimate`, `brag` *(on-demand only: triggered when user asks to make a launch/promo video by analyzing project code)*, `design-and-prototyping` (Figma, Google Stitch + `design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`)
 - **High-Craft Micro-Interactions & Transitions (Apply When Relevant):**
   - *Micro-Interactions:* `Search expand`, `Skeleton handoff`, `Tab pill glide`, `Toggle squash`, `Origin-aware menu`, `Magnetic button`, `Button to progress`, `Velocity tilt`, `Hold to confirm`, `Liquid heart`
   - *Transitions:* `Dark mode wipe`, `Number odometer`, `Text decode`, `Drag lift`, `Avatar fan-out`, `Toast stack`, `Swipe actions`, `Checkmark draw`, `Carousel depth`, `Delete collapse`

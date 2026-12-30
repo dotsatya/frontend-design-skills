@@ -164,5 +164,8 @@ Automatically consult core skills below, and load **conditional** skills on dema
 7. **Design & Prototyping (Load on demand when starting from Figma or Google Stitch):**
    - Load `design-and-prototyping` alongside the **Figma** plugin or **Google Stitch** skills (`design-md`, `enhance-prompt`, `taste-design`, `stitch-loop`) and **Stitch Design** plugin whenever translating Figma frames or Stitch generations into code.
 
+8. **Codebase-to-Launch-Video (On-Demand Only — Triggered Explicitly by User):**
+   - Load `brag` (`/brag`) **only** when the user explicitly asks to make a launch/promo/brag video by analyzing the current project's codebase (e.g., *"/brag"*, *"make a launch video from this project's code"*, *"turn this project into a video"*). Never run `brag` automatically on normal frontend builds.
+
 ## 5. GitHub Backup Repository
 - **Frontend Design Skills Repo:** `https://github.com/dotsatya/frontend-design-skills`

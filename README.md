@@ -47,6 +47,22 @@ chmod +x scripts/install.sh
 
 ---
 
+## At-a-Glance Guide: What Each Thing Does & When It Runs
+
+| Component | Trigger Mode | What It Does |
+| :--- | :--- | :--- |
+| **`rules/frontend-design.md` + `memory/GEMINI.md`** | **Always-On** | Enforces the 8 Web UI + 8 3D/WebGL standards, 10 micro-interactions, 10 transitions, natural-word auto-mapping, and Always-On Perplexity research (+ self-research fallback) |
+| **`perplexity` MCP** | **Always-On (+ Fallback)** | Searches real-time docs, pricing, and facts (zero fake data); falls back to built-in agent web search/Firecrawl if unavailable |
+| **`firecrawl`, `playwright`, `chrome-devtools`, `higgsfield` MCPs** | **Auto-Routed** | Plain words (*"analyze/pull data from this URL"*, *"test in browser"*, *"inspect open Chrome"*, *"generate AI image/video"*) automatically pick the matching MCP |
+| **`ui-ux-pro-max`, `impeccable`, `frontend-design`, `ui-registries-and-inspiration`** | **Core** | Color palettes, font pairings, shadcn registries (`@react-bits`, `@aceternity`, `@magicui`, `@motion-primitives`, `@shadcn-space`), and anti-generic QA |
+| **`animate`, `motion-framer`, `gsap-*`, `threejs-*`, `animated-web-extras`, `reanimate`** | **On-Demand** | Loaded when building animated sites, 3D/WebGL scenes, or cloning an animation frame-by-frame (`/reanimate`) |
+| **`brag` (`latent-spaces/brag`)** | **On-Demand (User-Triggered)** | Runs **only** when you explicitly ask to analyze the current project's code and turn it into a launch/brag video (`/brag`) |
+
+### Contents
+[1. Always-On Rules & Memory](#1-always-on-rules--global-memory-included-in-repo--auto-loaded) · [2. Bundled Local Skills](#2-bundled-local-skills-included-in-repo--copied-globally) · [3. Frontend & Design Skills](#3-frontend--design-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-frontend-design-mcp-servers) · [5. shadcn Registries](#5-animated-ui-component-registries-shadcn) · [6. UI Libraries & Inspiration](#6-ui-component-libraries--inspiration-galleries) · [7. Motion Libraries](#7-animated-page-scroll--motion-libraries-loaded-on-demand) · [11B. 10 Micro-Interactions & 10 Transitions](#11b-10-high-craft-micro-interactions--10-high-craft-transitions) · [12. Repo Layout](#12-repository-layout--maintainer-workflow)
+
+---
+
 ## 1. Always-On Rules & Global Memory *(Included in Repo → Auto-Loaded)*
 
 These load automatically on **every prompt** so normal requests (e.g. *"make a luxury website"*, *"build a realistic 3D product page"*, *"make it professional"*) automatically enforce all standards without memorizing keywords.
@@ -105,7 +121,10 @@ These load automatically on **every prompt** so normal requests (e.g. *"make a l
 12. **Reanimate (`reanimate`)** — *Auto-Installed (On-Demand)*
     - **Use:** Reverse-engineer and clone web animations, interactions, videos, GIFs, Lottie files, and WebGL/3D scenes frame by frame with Playwright & Bun verification
     - **GitHub:** https://github.com/NiazMorshed2007/reanimate
-13. **Design Taste Frontend (`design-taste-frontend`)** — *Optional (Manual Opt-In)*
+13. **Brag (`brag`)** — *Auto-Installed (On-Demand Only — User-Triggered)*
+    - **Use:** Analyzes the current project's codebase and turns it into a short, shareable launch video via HyperFrames. **Triggered only when you explicitly ask** (e.g., `/brag` or *"analyze this project's code and make a launch video"*).
+    - **GitHub:** https://github.com/latent-spaces/brag
+14. **Design Taste Frontend (`design-taste-frontend`)** — *Optional (Manual Opt-In)*
     - **Use:** Higher-taste frontend art direction and visual polish
     - **GitHub:** https://github.com/Leonxlnx/taste-skill
     - **Install manually:** `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -g` *(kept opt-in because `skills.sh` flags `scripts/look.mjs` / `library/sites.json` in its security audit)*
