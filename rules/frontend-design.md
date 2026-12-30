@@ -69,7 +69,7 @@ When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*,
 | **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
 
 ### Automatic Intent → MCP & Tool Routing (Zero Jargon Required)
-- **Always-On Real-Time Research (Perplexity MCP — Zero Fake Data):** In every project or build, **always use Perplexity MCP (`perplexity`)** to research real-time facts, docs, APIs, pricing, and references before writing content or code. Never invent or hallucinate fake data.
+- **Always-On Real-Time Research (Perplexity MCP + Self-Research Fallback — Zero Fake Data):** In every project or build, **always use Perplexity MCP (`perplexity`)** to research real-time facts, docs, APIs, pricing, and references before writing content or code. Never invent or hallucinate fake data. **Fallback:** If Perplexity MCP is unavailable or fails, the active agent MUST automatically research by itself (via built-in web search, Firecrawl, or research subagent) so every project starts with proper guidance, verified facts, and strong ideas.
 
 Never ask the user to name an MCP server, tool, or skill. Automatically pick the right MCP/tool/skill for each part of their request:
 
