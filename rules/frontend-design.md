@@ -30,6 +30,33 @@ Before delivering any website or landing page, verify:
 - [ ] Meaningful transitions are bound to scroll progress (`ScrollTrigger` or `useScroll`/`useTransform`).
 - [ ] Every button, card, and link has tactile hover + active feedback.
 
+### High-Craft Micro-Interactions & Transitions Catalog (Apply Whenever Relevant UI Patterns Appear)
+When building interactive UI, dashboards, forms, media, or product sections, use these **10 High-Craft Micro-Interactions** and **10 High-Craft Transitions** instead of flat static swaps:
+
+**10 High-Craft Micro-Interactions:**
+1. **Search expand** — Compact search icon/pill smoothly expanding into a full input with focused width & icon transition.
+2. **Skeleton handoff** — Shimmering skeleton placeholders crossfading/morphing cleanly into real loaded content without layout jump.
+3. **Tab pill glide** — Shared-element sliding active pill (`layoutId` / FLIP) gliding smoothly across tab triggers.
+4. **Toggle squash** — Tactile squash-and-stretch spring detent on switches and toggles.
+5. **Origin-aware menu** — Popovers and dropdowns scaling/fading from their exact trigger anchor (`transform-origin` at the button corner).
+6. **Magnetic button** — Subtle cursor-attracted pull on primary buttons/CTAs with inner label micro-parallax.
+7. **Button to progress** — Submit/action button morphing smoothly into a progress indicator and completion state.
+8. **Velocity tilt** — 3D perspective tilt driven by pointer or scroll velocity on cards and media frames.
+9. **Hold to confirm** — Press-and-hold radial/linear fill that commits destructive/critical actions only on completion and snaps back if released early.
+10. **Liquid heart** — Fluid SVG/particle burst + elastic scale pop on favorite/like interactions.
+
+**10 High-Craft Transitions:**
+1. **Dark mode wipe** — Circular/diagonal View Transitions (`clip-path` / `::view-transition-new`) theme wipe expanding from the toggle origin.
+2. **Number odometer** — Rolling vertical digit drums (`tabular-nums`) for live counters, metrics, and pricing changes.
+3. **Text decode** — Character-by-character glyph scramble decoding into the final headline or label.
+4. **Drag lift** — Elevation shadow, subtle scale-up, and cursor-coupled tilt when dragging or reordering items.
+5. **Avatar fan-out** — Stacked avatars fanning out smoothly with staggered rotation/arc on hover or focus.
+6. **Toast stack** — Stacked notifications with depth scaling, offset peek, and spring collapse/dismiss.
+7. **Swipe actions** — Gesture-driven row reveal with threshold snap and contextual action-color reveal.
+8. **Checkmark draw** — SVG `stroke-dashoffset` animated checkmark stroke with subtle completion pop.
+9. **Carousel depth** — 3D perspective, scale, and blur depth falloff across off-center carousel slides.
+10. **Delete collapse** — Smooth height, opacity, and margin collapse when removing items so siblings glide into place without jumping.
+
 ## 2. Mandatory 3D / WebGL Rendering Standards (Three.js / R3F Default)
 Whenever building any 3D web scene or interactive WebGL experience (Three.js / React Three Fiber), **never output flat, boxy, low-poly placeholders**. Apply all **8 technical techniques** below by default unless the user explicitly overrides one for a specific project:
 

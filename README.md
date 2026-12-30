@@ -257,6 +257,40 @@ Enable these in Antigravity's **Plugins / Marketplace** tab:
 
 ---
 
+## 11B. 10 High-Craft Micro-Interactions & 10 High-Craft Transitions
+
+Enforced in `rules/frontend-design.md` and `memory/GEMINI.md` so the AI replaces flat static swaps with tactile, intentional motion whenever those UI patterns appear:
+
+### 10 High-Craft Micro-Interactions
+| # | Pattern | What It Does |
+| :--- | :--- | :--- |
+| 1 | **Search expand** | Compact search icon/pill smoothly expands into a full input field |
+| 2 | **Skeleton handoff** | Shimmering skeleton placeholders crossfade/morph into real content without layout jump |
+| 3 | **Tab pill glide** | Shared-element active pill (`layoutId` / FLIP) glides smoothly across tab triggers |
+| 4 | **Toggle squash** | Tactile squash-and-stretch spring detent on switches and toggles |
+| 5 | **Origin-aware menu** | Popovers and dropdowns scale/fade from their exact trigger anchor (`transform-origin`) |
+| 6 | **Magnetic button** | Subtle cursor-attracted pull on primary CTAs with inner label micro-parallax |
+| 7 | **Button to progress** | Submit button morphs smoothly into a progress indicator and completion state |
+| 8 | **Velocity tilt** | 3D perspective tilt driven by pointer or scroll velocity on cards and media |
+| 9 | **Hold to confirm** | Press-and-hold radial/linear fill that commits only on completion and snaps back if released early |
+| 10 | **Liquid heart** | Fluid SVG/particle burst + elastic scale pop on favorite/like interactions |
+
+### 10 High-Craft Transitions
+| # | Pattern | What It Does |
+| :--- | :--- | :--- |
+| 1 | **Dark mode wipe** | Circular/diagonal View Transitions (`clip-path`) theme wipe expanding from the toggle origin |
+| 2 | **Number odometer** | Rolling vertical digit drums (`tabular-nums`) for live counters, KPIs, and pricing |
+| 3 | **Text decode** | Character-by-character glyph scramble decoding into the final headline or label |
+| 4 | **Drag lift** | Elevation shadow, subtle scale-up, and cursor-coupled tilt when dragging/reordering |
+| 5 | **Avatar fan-out** | Stacked avatars fanning out with staggered rotation/arc on hover or focus |
+| 6 | **Toast stack** | Stacked notifications with depth scaling, offset peek, and spring collapse/dismiss |
+| 7 | **Swipe actions** | Gesture-driven row reveal with threshold snap and contextual action color |
+| 8 | **Checkmark draw** | SVG `stroke-dashoffset` animated checkmark stroke with completion pop |
+| 9 | **Carousel depth** | 3D perspective, scale, and blur depth falloff across off-center carousel slides |
+| 10 | **Delete collapse** | Smooth height, opacity, and margin collapse so remaining list items glide into place |
+
+---
+
 ## 12. Repository Layout & Maintainer Workflow
 
 ```text
