@@ -59,7 +59,7 @@ chmod +x scripts/install.sh
 | **`brag` (`latent-spaces/brag`)** | **On-Demand (User-Triggered)** | Runs **only** when you explicitly ask to analyze the current project's code and turn it into a launch/brag video (`/brag`) |
 
 ### Contents
-[1. Always-On Rules & Memory](#1-always-on-rules--global-memory-included-in-repo--auto-loaded) · [2. Bundled Local Skills](#2-bundled-local-skills-included-in-repo--copied-globally) · [3. Frontend & Design Skills](#3-frontend--design-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-frontend-design-mcp-servers) · [5. shadcn Registries](#5-animated-ui-component-registries-shadcn) · [6. UI Libraries & Inspiration](#6-ui-component-libraries--inspiration-galleries) · [7. Motion Libraries](#7-animated-page-scroll--motion-libraries-loaded-on-demand) · [11B. 10 Micro-Interactions & 10 Transitions](#11b-10-high-craft-micro-interactions--10-high-craft-transitions) · [12. Repo Layout](#12-repository-layout--maintainer-workflow)
+[1. Always-On Rules & Memory](#1-always-on-rules--global-memory-included-in-repo--auto-loaded) · [2. Bundled Local Skills](#2-bundled-local-skills-included-in-repo--copied-globally) · [3. Frontend & Design Skills](#3-frontend--design-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-frontend-design-mcp-servers) · [5. shadcn Registries](#5-animated-ui-component-registries-shadcn) · [6. UI Libraries & Inspiration](#6-ui-component-libraries--inspiration-galleries) · [7. Motion Libraries](#7-animated-page-scroll--motion-libraries-loaded-on-demand) · [11B. 10 Micro-Interactions & 10 Transitions](#11b-10-high-craft-micro-interactions--10-high-craft-transitions) · [Keywords](#keywords) · [12. Repo Layout](#12-repository-layout--maintainer-workflow)
 
 ---
 
@@ -321,6 +321,75 @@ Enforced in `rules/frontend-design.md` and `memory/GEMINI.md` so the AI replaces
 | 10 | **Delete collapse** | Smooth height, opacity, and margin collapse so remaining list items glide into place |
 
 > **Natural Prompt Auto-Mapping:** You don't need to memorize these technical names. Everyday prompt words like *"professional"*, *"luxury"*, *"modern"*, *"sleek"*, *"interactive"*, or *"clone this"* automatically trigger the matching layout rules, micro-interactions, transitions, or `/reanimate` workflow for each section.
+
+---
+
+## Keywords
+
+When you write normal, everyday words in your prompt, the agent automatically understands your intent and fetches the matching standards, micro-interactions, and transitions below for each part of your UI.
+
+### When You Say: *"Make it professional / clean / enterprise / B2B / SaaS"*
+| Keyword | Description |
+| :--- | :--- |
+| **Visual hierarchy** | Prioritizes one dominant `<h1>` headline and one primary CTA per hero with zero competing buttons. |
+| **12-column grid** | Enforces strict `grid-cols-12` alignment and consistent spacing rhythm across every breakpoint. |
+| **Type scale** | Restricts typography to a clean 3-tier scale (**Display/Heading**, **Body**, **Label/Meta**). |
+| **One accent color** | Uses a single primary accent color while keeping surfaces, borders, and secondary text neutral and quiet. |
+| **Skeleton handoff** | Crossfades shimmering skeleton placeholders cleanly into real loaded content without layout jump. |
+| **Tab pill glide** | Slides a shared-element active pill (`layoutId` / FLIP) smoothly across tab triggers. |
+| **Origin-aware menu** | Scales and fades popovers/dropdowns from their exact trigger anchor (`transform-origin`). |
+| **Button to progress** | Morphs submit/action buttons smoothly into a progress indicator and completion state. |
+| **Checkmark draw** | Animates an SVG `stroke-dashoffset` checkmark stroke with a subtle completion pop. |
+| **Toast stack** | Stacks notifications with depth scaling, offset peek, and spring collapse/dismiss. |
+
+### When You Say: *"Make it more premium / luxury / editorial / high-end"*
+| Keyword | Description |
+| :--- | :--- |
+| **Visual hierarchy** | Pairs generous negative space with a single dominant headline and one primary CTA. |
+| **WebGL hero** | Replaces static hero boxes with an interactive 3D/WebGL or high-craft visual centerpiece. |
+| **Staggered reveal** | Animates headings and key content letter-by-letter, word-by-word, or element-by-element. |
+| **Scroll-linked motion** | Binds lighting shifts, parallax, and section morphs directly to scroll progress (`ScrollTrigger` / `useScroll`). |
+| **Magnetic button** | Adds subtle cursor-attracted pull on primary CTAs with inner label micro-parallax. |
+| **Velocity tilt** | Drives 3D perspective tilt on cards and media frames from pointer or scroll velocity. |
+| **Carousel depth** | Applies 3D perspective, scale, and blur depth falloff across off-center carousel slides. |
+| **Dark mode wipe** | Expands a circular/diagonal View Transition (`clip-path`) theme wipe from the toggle origin. |
+
+### When You Say: *"Make it modern / sleek / interactive / alive"*
+| Keyword | Description |
+| :--- | :--- |
+| **Micro-interactions** | Gives every button, card, and link tactile hover/active feedback with `prefers-reduced-motion` support. |
+| **Search expand** | Smoothly expands a compact search icon/pill into a full input field with focus transition. |
+| **Toggle squash** | Adds a tactile squash-and-stretch spring detent on switches and toggles. |
+| **Text decode** | Scrambles characters glyph-by-glyph before decoding into the final headline or label. |
+| **Number odometer** | Rolls vertical digit drums (`tabular-nums`) for live counters, KPIs, and pricing changes. |
+| **Avatar fan-out** | Fans stacked avatars outward with staggered rotation/arc on hover or focus. |
+| **Liquid heart** | Triggers a fluid SVG/particle burst and elastic scale pop on favorite/like clicks. |
+| **Drag lift** | Applies elevation shadow, subtle scale-up, and cursor-coupled tilt when dragging/reordering items. |
+| **Swipe actions** | Reveals row actions via gesture swipe with threshold snap and contextual action color. |
+| **Hold to confirm** | Fills a radial/linear ring on press-and-hold, committing critical actions only on completion. |
+| **Delete collapse** | Smoothly collapses height, opacity, and margin when removing items so siblings glide into place. |
+
+### When You Say: *"Make it 3D / immersive / futuristic / product showcase"*
+| Keyword | Description |
+| :--- | :--- |
+| **Procedural Geometry** | Sculpts curved, detailed meshes mathematically (`ExtrudeGeometry`, `LatheGeometry`, `TubeGeometry`) instead of raw boxes. |
+| **PBR Materials** | Uses `MeshPhysicalMaterial` / `MeshStandardMaterial` with calibrated roughness, metalness, clearcoat, and glass transmission. |
+| **GPU Instancing** | Renders repeated environment elements via `InstancedMesh` to maintain 60fps. |
+| **Procedural Textures** | Generates surface detail (noise, brushed metal, normal/roughness maps) via shaders or `CanvasTexture`. |
+| **Shadow Mapping** | Enables soft directional shadow maps angled for grounded, acne-free shadows. |
+| **Depth of Field** | Applies subtle post-processing DoF so the hero 3D subject stays sharp while the background falls off. |
+| **Scroll Animation** | Choreographs 3D camera paths and object reveals smoothly tied to scroll progress. |
+| **Emissive Materials** | Uses emissive materials (with subtle bloom when appropriate) for lamps, screens, and glowing accents. |
+
+### When You Say: *"Clone this / copy this / same animation as / match this"*
+| Keyword | Description |
+| :--- | :--- |
+| **`/reanimate`** | Records the reference site/video/GIF/Lottie, rebuilds the motion in your stack, and verifies frame-by-frame until timing and easing match. |
+
+### When You Say: *"Make a launch video from this project's code"* or *"`/brag`"*
+| Keyword | Description |
+| :--- | :--- |
+| **`/brag`** | **On-Demand Only:** Reads the current project's codebase directly and renders a short, shareable launch video via HyperFrames. |
 
 ---
 
