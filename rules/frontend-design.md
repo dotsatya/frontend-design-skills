@@ -69,12 +69,14 @@ When the user writes normal, everyday words (e.g., *"professional"*, *"luxury"*,
 | **"clone", "copy", "same animation as", "match this"** | Activate `/reanimate` (`reanimate` skill) to record, reverse-engineer frame-by-frame, rebuild, and verify |
 
 ### Automatic Intent → MCP & Tool Routing (Zero Jargon Required)
+- **Always-On Real-Time Research (Perplexity MCP — Zero Fake Data):** In every project or build, **always use Perplexity MCP (`perplexity`)** to research real-time facts, docs, APIs, pricing, and references before writing content or code. Never invent or hallucinate fake data.
+
 Never ask the user to name an MCP server, tool, or skill. Automatically pick the right MCP/tool/skill for each part of their request:
 
 | Natural User Request | Auto-Selected MCP / Tool |
 | :--- | :--- |
 | *"Analyze all the data from this website: [link]"*, *"Take content/data from this website [link/name]"*, *"Pull/scrape this URL"* | **Firecrawl MCP (`firecrawl`)** — extracts clean Markdown/structured page content |
-| *"Search the latest docs/trends/info on..."*, *"Research X in real time"* | **Perplexity MCP (`perplexity`)** — real-time web search & deep research |
+| *"Search the latest docs/trends/info on..."*, *"Research X in real time"* (or any real-world data needed) | **Perplexity MCP (`perplexity`)** *(Always-On)* — real-time web search & deep research, zero fake data |
 | *"Test this flow in a browser"*, *"Click/fill forms/automate this page"* | **Playwright MCP (`playwright`)** (or `webapp-testing` / browser subagent) |
 | *"Inspect what's open in my Chrome"*, *"Debug performance/network/console in Chrome"* | **Chrome DevTools MCP (`chrome-devtools`)** |
 | *"Generate custom hero/product images or AI video"* | **Higgsfield MCP (`higgsfield`)** (or `image-generator` / `gemini-api` where appropriate) |

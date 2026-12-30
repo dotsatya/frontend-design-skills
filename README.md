@@ -147,8 +147,8 @@ Require API keys or optional setup — copy desired entries into `~/.gemini/anti
    - **Use:** Full browser automation, clicks, forms, and live E2E testing
 8. **Chrome DevTools MCP (`chrome-devtools`)** — *Auto-Configured* (`npx -y chrome-devtools-mcp@latest`)
    - **Use:** Inspect and interact with open Chrome tabs, console, network, and performance
-9. **Perplexity MCP (`perplexity`)** — *Optional (`PERPLEXITY_API_KEY`)*
-   - **Use:** Real-time internet search and deep research without tab switching
+9. **Perplexity MCP (`perplexity`)** — *Always-On Auto-Configured (`PERPLEXITY_API_KEY`)*
+   - **Use:** Real-time internet search and deep research on every project — no tab switching, no copy-pasting, zero fake data
 10. **Firecrawl MCP (`firecrawl`)** — *Optional (`FIRECRAWL_API_KEY`)*
     - **Use:** Pull clean Markdown/structured data from any URL instantly
 11. **Higgsfield MCP (`higgsfield`)** — *Optional (OAuth: `https://mcp.higgsfield.ai/mcp`)*
