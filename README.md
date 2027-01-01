@@ -464,22 +464,22 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 5: `3D Procedural Environment, Realism & Day-to-Night Lighting`
+### Category 5: `Realistic 3D Natural Environment & Lighting`
 
-#### When You Say: *"Build a realistic 3D world / landscape / mountains / lake / nature / day-to-night sunset scene"*
+#### When You Say: *"Build a realistic 3D environment / natural world / outdoor scene / road with vehicles / forest / lake / mountains / sunset"*
 | Keyword | Description |
 | :--- | :--- |
-| **Displacement** | Heightmap/noise vertex displacement sculpting smooth hills into craggy alpine mountain peaks. |
-| **Procedural textures** | Multi-biome shader/noise materials blending rock, moss, and snow caps dynamically by slope and elevation. |
-| **Alpha-cut foliage** | Alpha-tested (`alphaTest`) needle/leaf cards replacing flat low-poly cones with detailed pine needles and foliage silhouettes. |
-| **Instancing** | GPU `InstancedMesh` rendering thousands of grass blades and wildflowers at 60fps. |
-| **Soft shadows** | Calibrated directional sunlight casting soft, grounded shadows across terrain, trees, and structures. |
+| **Displacement** | Heightmap/noise vertex displacement sculpting smooth terrain into natural hills, valleys, roadsides, and mountain peaks. |
+| **Procedural textures** | Multi-surface shader/noise materials blending rock, moss, soil, asphalt, and snow dynamically by slope and elevation. |
+| **Alpha-cut foliage** | Alpha-tested (`alphaTest`) needle/leaf cards replacing flat low-poly cones with detailed pine needles, trees, and roadside foliage. |
+| **Instancing** | GPU `InstancedMesh` rendering thousands of grass blades, wildflowers, rocks, or roadside props at 60fps. |
+| **Soft shadows** | Calibrated directional sunlight casting soft, grounded shadows across terrain, vehicles, trees, and structures. |
 | **Subsurface scattering** | Translucent backlit light transmission (`transmission` / SSS wrap) so sunlight glows softly through thin petals and leaves from behind. |
-| **Planar reflection** | Mirror-like lake reflection (`MeshReflectorMaterial` / planar render target) accurately reflecting terrain, trees, and cabins. |
+| **Planar reflection** | Mirror-like water/puddle reflections (`MeshReflectorMaterial` / planar render target) accurately reflecting terrain, sky, and surroundings. |
 | **Animated normals** | Time-driven scrolling normal maps and vertex wind sway making water ripples, grass, and flowers flow naturally. |
-| **Volumetric fog** | Layered golden-hour atmospheric mist (`FogExp2` / volumetric scattering) drifting softly across background valleys and water. |
-| **Bloom** | Selective HDR emissive windows and lanterns paired with subtle `<Bloom>` so interior lights glow warmly from outside. |
-| **Day-to-sunset-to-night** | Scroll- or timeline-driven atmospheric cycle transitioning smoothly from daylight → warm sunset → subtle glowing night mode. |
+| **Volumetric fog** | Layered atmospheric mist (`FogExp2` / volumetric scattering) drifting softly across background valleys, highways, and horizons. |
+| **Bloom** | Selective HDR emissive lights (e.g., cabin windows, headlights, streetlights, lanterns) paired with subtle `<Bloom>` so light sources glow naturally. |
+| **Day-to-sunset-to-night *(optional)*** | Example lighting progression transitioning smoothly from daylight → golden-hour sunset → subtle night mode with emissive lights turning on. |
 
 ---
 
