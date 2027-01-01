@@ -450,7 +450,40 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 4: `3D Interactive Product Anatomy, Scroll & Exploded View`
+### Category 4: `Production Engineering — Fast, Secure, Scalable & Reliable`
+
+#### When You Say: *"Make it fast / secure / scalable / reliable / production-ready / add caching, rate limiting, or observability"*
+*(Adds the production engineering checks not already covered in Categories 1–3, complementing `Skeleton handoff`, `Optimistic UI`, `No layout shifts`, `Debounce search`, `API timeouts`, `Circuit breakers`, and `Idempotency keys`.)*
+
+| Pillar | Keyword | Description |
+| :--- | :--- | :--- |
+| **Fast** | **Redis caching** | Cache hot reads and session/rate-limit state in Redis to cut database latency. |
+| **Fast** | **Lazy-load images** | Defer off-screen media (`loading="lazy"`) until near the viewport to keep initial loads fast. |
+| **Fast** | **WebP photos** | Serve compressed modern image formats (WebP/AVIF via `next/image`) instead of heavy raw PNG/JPEGs. |
+| **Fast** | **Paginate API** | Use cursor or page-size pagination on list endpoints instead of unbounded full-table responses. |
+| **Fast** | **Fix N+1 queries** | Batch relational reads (`JOIN` / `include` / DataLoader) instead of querying inside loops. |
+| **Fast** | **Brotli compression** | Serve static bundles and API payloads with Brotli (`br`) / gzip compression. |
+| **Looks Good** | **Empty states** | Design helpful zero-data states with clear next actions instead of blank containers. |
+| **Secure** | **Argon2id passwords** | Hash user passwords with Argon2id (never plain text or weak hashes). |
+| **Secure** | **API keys on server** | Keep secrets and third-party API keys strictly in server environment variables, never in client bundles. |
+| **Secure** | **RBAC** | Enforce Role-Based Access Control on both server routes/APIs and UI actions. |
+| **Secure** | **No SQL injection** | Use parameterized queries / prepared statements / typed ORMs for every database query. |
+| **Secure** | **Rate limiting** | Protect auth, search, and mutation endpoints against abuse with per-IP/user rate limits. |
+| **Secure** | **Secure cookies** | Set session cookies with `HttpOnly`, `Secure`, and `SameSite` flags. |
+| **Scalable** | **Horizontal scaling** | Design services so multiple instances can scale out behind traffic spikes without shared local state. |
+| **Scalable** | **Job queue** | Offload heavy emails, media processing, and webhooks to asynchronous background job queues. |
+| **Scalable** | **Stateless servers** | Keep app servers stateless (store session/state in DB or Redis) for seamless multi-instance routing. |
+| **Scalable** | **Load balancing** | Distribute incoming traffic evenly across healthy server instances with health checks. |
+| **Reliable** | **Automated backups** | Schedule automated database snapshots with tested restore verification. |
+| **Reliable** | **Structured logs** | Emit JSON structured logs with request IDs for fast debugging and filtering. |
+| **Reliable** | **OpenTelemetry** | Instrument distributed traces, spans, and metrics across frontend/API/DB boundaries. |
+| **Reliable** | **Integration tests** | Test end-to-end API, database, and auth flows automatically before deploy. |
+| **Reliable** | **Auto rollbacks** | Trigger automatic deployment rollbacks when error rates or health checks spike post-release. |
+| **Reliable** | **Monitor p95** | Track `p95` latency and error budgets continuously instead of relying on averages. |
+
+---
+
+### Category 5: `3D Interactive Product Anatomy, Scroll & Exploded View`
 
 #### When You Say: *"Show what's inside / product anatomy / exploded view / headphones / smartphone / car / hardware"*
 | Keyword | Behavior & Visual Effect |
@@ -464,7 +497,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 5: `Realistic 3D Natural Environment & Lighting`
+### Category 6: `Realistic 3D Natural Environment & Lighting`
 
 #### When You Say: *"Build a realistic 3D environment / natural world / outdoor scene / road with vehicles / forest / lake / mountains / sunset"*
 | Keyword | Description |

@@ -155,6 +155,15 @@ Before delivering any 3D/WebGL scene, verify:
 9. **09 Server errors** — Scoped `5xx` error boundaries with human-readable recovery actions instead of blank crashes.
 10. **10 Deleted posts** — Clean `404`/tombstone states, safe redirects, or optimistic-delete rollbacks.
 
+### Subcategory: `Production Engineering — Fast, Secure, Scalable & Reliable`
+*(Auto-applied whenever building full-stack apps or when the user mentions `"fast"`, `"secure"`, `"scalable"`, `"reliable"`, `"caching"`, `"rate limit"`, or `"observability"`)*
+
+1. **Fast:** `Redis caching`, `Lazy-load images`, `WebP photos`, `Paginate API`, `Fix N+1 queries`, `Brotli compression` (plus `Debounce search`).
+2. **Looks Good:** `Empty states` (complementing `Skeleton handoff`, `Optimistic UI`, `No layout shifts`, `Responsive layouts`, `Page transitions`).
+3. **Secure:** `Argon2id passwords`, `API keys on server` (never in client bundles), `RBAC`, `No SQL injection` (parameterized queries), `Rate limiting`, `Secure cookies` (`HttpOnly`, `Secure`, `SameSite`).
+4. **Scalable:** `Horizontal scaling`, `Job queue`, `Stateless servers`, `Load balancing` (complementing `Circuit breakers` & `Idempotency keys`).
+5. **Reliable:** `Automated backups`, `Structured logs`, `OpenTelemetry`, `Integration tests`, `Auto rollbacks`, `Monitor p95` (complementing `API timeouts`).
+
 ## 3. Stack & Auto-Setup
 Automatically ensure these dependencies and setups are configured without asking the user to run manual terminal commands:
 
