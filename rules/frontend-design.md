@@ -141,16 +141,6 @@ Before delivering any 3D/WebGL scene, verify:
 11. **Motion blur:** Apply subtle velocity/camera motion blur on fast-moving subjects (vehicles, rigged characters, camera sweeps) for natural filmic motion.
 12. **Day-to-sunset-to-night *(optional)*:** Example lighting progression animating sky atmosphere and interior/vehicle emissive glow smoothly from daylight → sunset → subtle night mode.
 
-### Subcategory: `3D Character Rigging & Render Pass Pipeline`
-*(Auto-applied when animating 3D characters, articulated rigs, or pass-based look-dev breakdowns in Three.js / Blender)*
-
-1. **Rig:** Build or load a clean multi-bone skeletal armature (`Skeleton` / `SkinnedMesh`) with natural joint limits and skin weights.
-2. **Animation:** Drive frame-accurate keyframe/procedural motion (`threejs-animation`) with realistic weight transfer and clip blending.
-3. **Clay pass:** Verify pure silhouette, anatomy, and ground contact in neutral matte clay before shading.
-4. **Normals pass:** Inspect tangent/world normals so curved shading and reflections behave cleanly without flipped faces.
-5. **Textures pass:** Apply calibrated PBR albedo, roughness, and bump detail over verified geometry.
-6. **Final render:** Composite directional/IBL light, atmospheric haze, planar reflections, and velocity motion blur.
-
 ### Subcategory: `Network Issue & Edge-Case Resilience` (10 Real-World Guards)
 *(Auto-applied whenever the user mentions `"network issue"`, `"offline"`, `"slow internet"`, `"production-ready"`, `"resilient"`, or `"handle edge cases"`)*
 
