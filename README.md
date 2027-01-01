@@ -477,8 +477,9 @@ When you write normal, everyday words in your prompt, the agent automatically un
 | **Subsurface scattering** | Translucent backlit light transmission (`transmission` / SSS wrap) so sunlight glows softly through thin petals and leaves from behind. |
 | **Planar reflection** | Mirror-like water/puddle reflections (`MeshReflectorMaterial` / planar render target) accurately reflecting terrain, sky, and surroundings. |
 | **Animated normals** | Time-driven scrolling normal maps and vertex wind sway making water ripples, grass, and flowers flow naturally. |
-| **Volumetric fog** | Layered atmospheric mist (`FogExp2` / volumetric scattering) drifting softly across background valleys, highways, and horizons. |
+| **Volumetric fog** | Layered atmospheric mist and haze (`FogExp2` / volumetric scattering) drifting softly across background valleys, highways, lakes, and horizons. |
 | **Bloom** | Selective HDR emissive lights (e.g., cabin windows, headlights, streetlights, lanterns) paired with subtle `<Bloom>` so light sources glow naturally. |
+| **Motion blur** | Subtle velocity/camera motion blur on moving subjects (vehicles, characters, skates, fast pans) so motion feels fluid and natural instead of strobing. |
 | **Day-to-sunset-to-night *(optional)*** | Example lighting progression transitioning smoothly from daylight → golden-hour sunset → subtle night mode with emissive lights turning on. |
 
 ---

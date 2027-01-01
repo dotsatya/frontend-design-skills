@@ -136,9 +136,10 @@ Before delivering any 3D/WebGL scene, verify:
 6. **Subsurface scattering:** Apply translucent backlit shading so light passes softly through thin petals and leaves from behind.
 7. **Planar reflection:** Use mirror-like planar reflections (`MeshReflectorMaterial` / render target) for lakes and wet surfaces.
 8. **Animated normals:** Drive water ripples and gentle grass/flower sway with time-animated normal maps and vertex motion.
-9. **Volumetric fog:** Add subtle atmospheric mist/haze across background valleys, roads, and water.
+9. **Volumetric fog:** Add subtle atmospheric mist and haze across background valleys, roads, and water.
 10. **Bloom:** Pair HDR emissive accents (cabin windows, vehicle headlights, lanterns) with subtle post-processing bloom.
-11. **Day-to-sunset-to-night *(optional)*:** Example lighting progression animating sky atmosphere and interior/vehicle emissive glow smoothly from daylight → sunset → subtle night mode.
+11. **Motion blur:** Apply subtle velocity/camera motion blur on fast-moving subjects (vehicles, rigged characters, camera sweeps) for natural filmic motion.
+12. **Day-to-sunset-to-night *(optional)*:** Example lighting progression animating sky atmosphere and interior/vehicle emissive glow smoothly from daylight → sunset → subtle night mode.
 
 ### Subcategory: `Network Issue & Edge-Case Resilience` (10 Real-World Guards)
 *(Auto-applied whenever the user mentions `"network issue"`, `"offline"`, `"slow internet"`, `"production-ready"`, `"resilient"`, or `"handle edge cases"`)*
