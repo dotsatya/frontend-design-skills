@@ -450,7 +450,21 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 4: `3D Interactive Product Anatomy, Scroll & Exploded View`
+### Category 4: `3D Character Rigging & Render Pass Pipeline`
+
+#### When You Say: *"3D character animation / skeletal rig / clay pass / normal pass / look-dev breakdown"*
+| Keyword | Description |
+| :--- | :--- |
+| **Rig** | Multi-bone skeletal armature (`Skeleton` / `SkinnedMesh` / glTF hierarchy) with calibrated joint constraints and weight painting for articulated motion. |
+| **Animation** | Frame-accurate skeletal keyframe and procedural motion (`threejs-animation`) with natural weight transfer, arcs, and clip crossfading. |
+| **Clay pass** | Matte neutral-gray clay render pass inspecting silhouette, proportions, surface contact, and spacing before adding materials. |
+| **Normals pass** | World/tangent-space normal visualization pass verifying smooth surface curvature, shading continuity, and zero inverted faces. |
+| **Textures pass** | Physically calibrated albedo, roughness, and bump/normal maps applied over verified geometry before final lighting. |
+| **Final render** | Full lighting, atmospheric haze, planar reflections, and velocity motion blur composited together for filmic natural realism. |
+
+---
+
+### Category 5: `3D Interactive Product Anatomy, Scroll & Exploded View`
 
 #### When You Say: *"Show what's inside / product anatomy / exploded view / headphones / smartphone / car / hardware"*
 | Keyword | Behavior & Visual Effect |
@@ -464,7 +478,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 5: `Realistic 3D Natural Environment & Lighting`
+### Category 6: `Realistic 3D Natural Environment & Lighting`
 
 #### When You Say: *"Build a realistic 3D environment / natural world / outdoor scene / road with vehicles / forest / lake / mountains / sunset"*
 | Keyword | Description |
