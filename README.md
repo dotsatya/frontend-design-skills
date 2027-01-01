@@ -450,6 +450,22 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
+## Keywords
+
+### `3D Interactive Product Anatomy, Scroll & Exploded View`
+Use this category for physical products, headphones, smartphones, cars, hardware, or craft showcases when showing cinematic staging, depth, and how the product is built inside:
+
+| Keyword | Behavior & Visual Effect |
+| :--- | :--- |
+| **Full-bleed hero** | Edge-to-edge full-viewport stage where the product fills the frame cleanly (1 dominant headline + 1 primary CTA) instead of a boxed card. |
+| **Low-key lighting** | Moody dark studio backdrop with warm directional key/rim lighting, grounded reflections, and high-contrast cream display type + single accent CTA. |
+| **Type in the scene** | Oversized bold display typography layered **behind** the foreground hero object so the subject subtly overlaps the lower letter edges for real Z-depth. |
+| **Depth of field** | Foreground near-lens blur + soft background falloff keeping the primary hero product tack-sharp while separating depth planes. |
+| **Scroll camera** | Scroll-linked camera push and object motion where the behind-object depth text recedes smoothly into the next beat. |
+| **Exploded view** | Scroll-driven vertical separation of the object into internal layers/parts with crisp horizontal leader lines and component labels. |
+
+---
+
 ## 12. Repository Layout & Maintainer Workflow
 
 ```text

@@ -115,6 +115,16 @@ Before delivering any 3D/WebGL scene, verify:
 - [ ] Camera paths and 3D object reveals/assemblies are bound to scroll progress.
 - [ ] Lamps, screens, and glowing accents use emissive materials (with subtle bloom when appropriate).
 
+### Subcategory: `3D Interactive Product Anatomy, Scroll & Exploded View`
+*(Auto-applied for headphones, smartphones, cars, hardware, food craft, and product showcase sites when the user asks to show what's inside, product anatomy, scroll reveal, or exploded view)*
+
+1. **Full-bleed hero:** Edge-to-edge full-viewport visual canvas where the hero product/object owns the stage rather than sitting inside a boxed card (keeping 1 dominant headline and 1 primary CTA).
+2. **Low-key lighting:** Moody dark backdrop with warm directional studio key/rim lighting, soft table/ground reflections, subtle atmospheric particles/steam, and crisp high-contrast cream typography + single accent CTA.
+3. **Type in the scene:** Oversized bold display typography layered directly **behind** the foreground hero object so the product slightly overlaps the lower letter edges, creating physical Z-depth.
+4. **Depth of field:** Optical foreground near-lens blur + soft background falloff so the primary hero object stays razor-sharp while depth planes separate cleanly.
+5. **Scroll camera:** Scroll-linked camera/object push where the depth typography fades/recedes cleanly on scroll as the hero object animates smoothly into the next beat.
+6. **Exploded view:** Scroll-driven vertical separation of the object into its constituent internal parts/layers with clean horizontal pointer lines and aligned component labels showing how it is built.
+
 ## 3. Stack & Auto-Setup
 Automatically ensure these dependencies and setups are configured without asking the user to run manual terminal commands:
 
