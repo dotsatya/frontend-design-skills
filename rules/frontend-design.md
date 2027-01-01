@@ -125,6 +125,20 @@ Before delivering any 3D/WebGL scene, verify:
 5. **Scroll camera:** Scroll-linked camera/object push where the depth typography fades/recedes cleanly on scroll as the hero object animates smoothly into the next beat.
 6. **Exploded view:** Scroll-driven vertical separation of the object into its constituent internal parts/layers with clean horizontal pointer lines and aligned component labels showing how it is built.
 
+### Subcategory: `Network Issue & Edge-Case Resilience` (10 Real-World Guards)
+*(Auto-applied whenever the user mentions `"network issue"`, `"offline"`, `"slow internet"`, `"production-ready"`, `"resilient"`, or `"handle edge cases"`)*
+
+1. **01 Network switch** — Handle online/offline transitions cleanly without losing unsaved UI state.
+2. **02 Slow internet** — Progressive loading, skeletons, optimistic updates, and timeout handling.
+3. **03 Restricted Wi-Fi** — Graceful fallbacks when captive portals/firewalls block external CDNs, fonts, or sockets.
+4. **04 API delays** — Non-blocking pending states, debouncing, and `AbortController` race-condition guards.
+5. **05 Provider outages** — Circuit-breaker fallback UI, exponential-backoff retries, and clear status banners.
+6. **06 Duplicate payments** — Idempotency keys, instant submit locking, and pending payment reconciliation.
+7. **07 Expired sessions** — Silent token refresh or state-preserving re-auth without losing route or form data.
+8. **08 Missing images** — `onError` fallback placeholders/initials and aspect-ratio reservation to prevent layout shift.
+9. **09 Server errors** — Scoped `5xx` error boundaries with human-readable recovery actions instead of blank crashes.
+10. **10 Deleted posts** — Clean `404`/tombstone states, safe redirects, or optimistic-delete rollbacks.
+
 ## 3. Stack & Auto-Setup
 Automatically ensure these dependencies and setups are configured without asking the user to run manual terminal commands:
 

@@ -431,9 +431,9 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
-### Category 3: Edgecase (`edgecase` — Resilience, Network & Failure Handling Keywords)
+### Category 3: Network Issue & Edgecase (`network-issue` / `edgecase` — Resilience, Network & Failure Handling Keywords)
 
-#### When You Say: *"Make it production-ready / resilient / reliable / handle edge cases / fix errors"*
+#### When You Say: *"Handle network issues / make it production-ready / resilient / reliable / handle edge cases / fix errors"*
 | Keyword | Description |
 | :--- | :--- |
 | **Network switch** | Handles online/offline transitions (Wi-Fi ↔ cellular) and reconnects cleanly without losing unsaved UI state. |
