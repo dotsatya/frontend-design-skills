@@ -452,6 +452,19 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ## Keywords
 
+### Quick Prompt Cheat Sheet (Plain English → Auto-Triggered Rules)
+You do not need to memorize skill or keyword names—say normal phrases like these and the agent fetches the matching standards automatically:
+
+| Normal Words You Can Say | What Gets Triggered Automatically |
+| :--- | :--- |
+| *"Show what's inside these headphones / smartphone / car"*, *"exploded view"*, *"product anatomy"* | **3D Interactive Product Anatomy, Scroll & Exploded View** (`Full-bleed hero`, `Low-key lighting`, `Type in the scene`, `Depth of field`, `Scroll camera`, `Exploded view`) |
+| *"Make a 3D glossy app"*, *"glass effect website"*, *"glossy effect app"*, *"floating UI"*, *"SaaS dashboard"* | **App Development & Floating Glass UI** (`Visual hierarchy`, `8-point grid`, `4-size font scale`, `Layered floating glass effect`, `Ambient background light` + micro-interactions) |
+| *"Handle network issues"*, *"make it production-ready"*, *"handle slow internet / offline"*, *"fix edge cases"* | **Network Issue & Edge-Case Resilience** (all **10 Guards**: `Network switch`, `Slow internet`, `Restricted Wi-Fi`, `API delays`, `Provider outages`, `Duplicate payments`, `Expired sessions`, `Missing images`, `Server errors`, `Deleted posts` + `break-ui`, `fix-layout-shift`) |
+| *"Build a professional / luxury / modern website"* | **8 Website Standards** (`1` headline + `1` CTA, `12-column` grid, `3-tier` type scale, `1` accent color, WebGL hero, staggered reveal, scroll-linked motion, micro-interactions) |
+| *"Build an interactive 3D / futuristic showcase"* | **8 Three.js / WebGL Standards** (procedural geometry, PBR materials, `InstancedMesh`, procedural textures, soft shadows, DoF, scroll camera, emissive) |
+| *"Clone this animation"*, *"recreate this reel"* / *"`/brag`"* | **`/reanimate`** (frame-by-frame recreation) / **`/brag`** *(on-demand launch video from project code)* |
+| *"Search real-time info"* / *"Take data from this URL"* / *"Test in browser"* | **Perplexity MCP** *(always-on)* / **Firecrawl MCP** / **Playwright & Chrome DevTools MCP** |
+
 ### `3D Interactive Product Anatomy, Scroll & Exploded View`
 Use this category for physical products, headphones, smartphones, cars, hardware, or craft showcases when showing cinematic staging, depth, and how the product is built inside:
 
