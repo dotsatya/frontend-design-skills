@@ -464,6 +464,25 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ---
 
+### Category 5: `3D Procedural Environment, Realism & Day-to-Night Lighting`
+
+#### When You Say: *"Build a realistic 3D world / landscape / mountains / lake / nature / day-to-night sunset scene"*
+| Keyword | Description |
+| :--- | :--- |
+| **Displacement** | Heightmap/noise vertex displacement sculpting smooth hills into craggy alpine mountain peaks. |
+| **Procedural textures** | Multi-biome shader/noise materials blending rock, moss, and snow caps dynamically by slope and elevation. |
+| **Alpha-cut foliage** | Alpha-tested (`alphaTest`) needle/leaf cards replacing flat low-poly cones with detailed pine needles and foliage silhouettes. |
+| **Instancing** | GPU `InstancedMesh` rendering thousands of grass blades and wildflowers at 60fps. |
+| **Soft shadows** | Calibrated directional sunlight casting soft, grounded shadows across terrain, trees, and structures. |
+| **Subsurface scattering** | Translucent backlit light transmission (`transmission` / SSS wrap) so sunlight glows softly through thin petals and leaves from behind. |
+| **Planar reflection** | Mirror-like lake reflection (`MeshReflectorMaterial` / planar render target) accurately reflecting terrain, trees, and cabins. |
+| **Animated normals** | Time-driven scrolling normal maps and vertex wind sway making water ripples, grass, and flowers flow naturally. |
+| **Volumetric fog** | Layered golden-hour atmospheric mist (`FogExp2` / volumetric scattering) drifting softly across background valleys and water. |
+| **Bloom** | Selective HDR emissive windows and lanterns paired with subtle `<Bloom>` so interior lights glow warmly from outside. |
+| **Day-to-sunset-to-night** | Scroll- or timeline-driven atmospheric cycle transitioning smoothly from daylight → warm sunset → subtle glowing night mode. |
+
+---
+
 ## 12. Repository Layout & Maintainer Workflow
 
 ```text

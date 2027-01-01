@@ -125,6 +125,21 @@ Before delivering any 3D/WebGL scene, verify:
 5. **Scroll camera:** Scroll-linked camera/object push where the depth typography fades/recedes cleanly on scroll as the hero object animates smoothly into the next beat.
 6. **Exploded view:** Scroll-driven vertical separation of the object into its constituent internal parts/layers with clean horizontal pointer lines and aligned component labels showing how it is built.
 
+### Subcategory: `3D Procedural Environment, Realism & Day-to-Night Lighting`
+*(Auto-applied when building realistic 3D landscapes, nature scenes, lakes, mountains, or day-to-sunset-to-night WebGL worlds)*
+
+1. **Displacement:** Sculpt smooth terrain meshes into detailed mountains via procedural height/noise vertex displacement.
+2. **Procedural textures:** Blend rock, moss, and snow procedurally by slope and altitude instead of flat colors.
+3. **Alpha-cut foliage:** Use `alphaTest` foliage cards for detailed pine needles and leaves instead of solid low-poly cones.
+4. **Instancing:** Render thousands of grass blades and wildflowers via GPU `InstancedMesh` at 60fps.
+5. **Soft shadows:** Cast soft directional sunlight shadows grounded cleanly across terrain and structures.
+6. **Subsurface scattering:** Apply translucent backlit shading so light passes softly through thin petals and leaves from behind.
+7. **Planar reflection:** Use mirror-like planar water reflections (`MeshReflectorMaterial` / render target) for lakes.
+8. **Animated normals:** Drive water ripples and gentle grass/flower sway with time-animated normal maps and vertex motion.
+9. **Volumetric fog:** Add subtle golden-hour atmospheric mist across background valleys and water.
+10. **Bloom:** Pair HDR emissive cabin windows/lanterns with subtle post-processing bloom for warm interior glow.
+11. **Day-to-sunset-to-night:** Animate lighting, sky atmosphere, and interior emissive glow smoothly from daylight → sunset → subtle night mode.
+
 ### Subcategory: `Network Issue & Edge-Case Resilience` (10 Real-World Guards)
 *(Auto-applied whenever the user mentions `"network issue"`, `"offline"`, `"slow internet"`, `"production-ready"`, `"resilient"`, or `"handle edge cases"`)*
 
