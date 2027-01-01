@@ -411,7 +411,7 @@ When you write normal, everyday words in your prompt, the agent automatically un
 
 ### Category 2: App Development & Floating Glass UI Keywords
 
-#### When You Say: *"Build an app / dashboard / SaaS UI / mobile app / floating UI"*
+#### When You Say: *"Build an app / dashboard / SaaS UI / mobile app / floating UI / 3D glossy app / glass effect website / glossy effect app"*
 | Keyword | Description |
 | :--- | :--- |
 | **Visual hierarchy** | Establishes clear focal weight, primary-vs-secondary contrast, and unambiguous action priority in every view. |
